@@ -17,4 +17,7 @@ Figures are from the US Census Bureau's decennial census. OpenDataWV isn't endor
 | `year` | Census year |
 | `population` | People counted in West Virginia |
 
-Source: [Census QuickFacts, West Virginia](https://www.census.gov/quickfacts/fact/table/WV/POP010220) for 2020. The build checks that the 55 counties add up to the 2020 state total.
+Sources, both checked row by row on January 1, 2027:
+
+- Counties: [2020 Census redistricting file for West Virginia](https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/West_Virginia/)
+- State: [Census apportionment tables, 1910 to 2020](https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/apportionment.csv)
