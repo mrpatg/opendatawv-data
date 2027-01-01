@@ -10,12 +10,12 @@ source_urls:
 - https://raleighcounty.gov
 - https://code.wvlegislature.gov/7-1-3/
 - https://code.wvlegislature.gov/16-13A-2/
-last_checked: '2027-01-01'
+last_checked: '2026-12-31'
 what_it_does: Runs the county’s business affairs, including its budget and levies. It also oversees
   wills and estates, and creates public service districts.
 data_collected: Wills, estate settlements and other papers filed with the county.
-how_collected: People and estates file them with the county through the county clerk.
-data_source: People, estates and organizations with business before the county.
+how_collected: not_found_yet
+data_source: not_found_yet
 used_for: not_found_yet
 where_public:
   status: not_found_yet

@@ -10,13 +10,13 @@ source_urls:
 - https://www.courtswv.gov/public-resources/court-information-county/raleigh_county
 - https://www.courtswv.gov/lower-courts/circuit-courts
 - https://www.courtswv.gov/court-record-access
-last_checked: '2027-01-01'
+last_checked: '2026-12-31'
 what_it_does: Hears felonies, larger civil cases and appeals from lower courts. Raleigh County
   is the 14th Judicial Circuit.
-data_collected: Case filings, evidence and rulings.
-how_collected: Filed by the people involved and recorded in court.
-data_source: People, lawyers and agencies involved in a case.
-used_for: Deciding cases.
+data_collected: not_found_yet
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
 where_public:
   status: online
   summary: Circuit court records from all 55 counties can be searched online.

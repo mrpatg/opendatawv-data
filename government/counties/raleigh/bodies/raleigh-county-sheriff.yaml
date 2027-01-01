@@ -10,13 +10,12 @@ source_urls:
 - https://raleighcounty.gov
 - https://code.wvlegislature.gov/11A-1-4/
 - https://raleighcountyassessor.com/
-last_checked: '2027-01-01'
-what_it_does: Collects every tax levied in the county, as its treasurer. The office also handles
-  law enforcement.
-data_collected: Property tax bills and payments. Law enforcement records have not been researched
-  yet.
+last_checked: '2026-12-31'
+review_note: The office’s law enforcement work and records still need research.
+what_it_does: Collects every tax levied in the county, as its treasurer.
+data_collected: Property tax bills and payments.
 how_collected: not_found_yet
-data_source: Property values come from the assessor.
+data_source: not_found_yet
 used_for: Collecting property taxes.
 where_public:
   status: online

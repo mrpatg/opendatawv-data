@@ -9,13 +9,13 @@ official_website: https://raleighcounty.gov
 source_urls:
 - https://raleighcounty.gov
 - https://code.wvlegislature.gov/7-4-1/
-last_checked: '2027-01-01'
+last_checked: '2026-12-31'
 what_it_does: Prosecutes crimes in the county and handles civil cases for the state and the
   county school board.
 data_collected: Reports of crimes committed in the county.
-how_collected: Public officers must report criminal offenses to the office.
-data_source: Public officers.
-used_for: Deciding on and carrying out prosecutions.
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
 where_public:
   status: not_found_yet
   summary: We have not found a public source yet.

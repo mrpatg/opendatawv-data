@@ -11,9 +11,9 @@ source_urls:
 - https://code.wvlegislature.gov/18-5-13/
 last_checked: '2027-01-01'
 what_it_does: Runs the county’s public schools, including buildings, staff and buses.
-data_collected: Student enrollment, attendance and school financial records.
-how_collected: Families enroll students through the district’s site. Schools keep attendance.
-data_source: Families, students and schools.
+data_collected: not_found_yet
+how_collected: not_found_yet
+data_source: not_found_yet
 used_for: Running schools. Attendance can also decide whether a small elementary school closes.
 where_public:
   status: online

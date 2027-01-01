@@ -10,12 +10,12 @@ source_urls:
 - https://raleighcounty.gov
 - https://code.wvlegislature.gov/39-1-2/
 - https://code.wvlegislature.gov/7-1-3/
-last_checked: '2027-01-01'
+last_checked: '2026-12-31'
 what_it_does: Records deeds, contracts and other legal papers for the county.
 data_collected: Deeds, deeds of trust, contracts and powers of attorney.
-how_collected: People bring in signed papers that have been acknowledged or witnessed.
-data_source: Buyers, sellers, lenders and others recording a document.
-used_for: Keeping an official record of who signed what, including who owns property.
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
 where_public:
   status: not_found_yet
   summary: We have not found a public source yet.

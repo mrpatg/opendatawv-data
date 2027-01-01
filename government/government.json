@@ -413,7 +413,7 @@
     "https://www.regiononepdc.org/_files/ugd/a7c277_d6f67a4853fa4fa0bb0f772960f138d4.pdf"
    ],
    "last_checked": "2027-01-01",
-   "what_it_does": "Provides public housing in Beckley. The details of its programs still need checking.",
+   "what_it_does": "not_found_yet",
    "data_collected": "not_found_yet",
    "how_collected": "not_found_yet",
    "data_source": "not_found_yet",
@@ -502,11 +502,12 @@
     "https://npin.cdc.gov/organization/beckley-raleigh-county-health-department"
    ],
    "last_checked": "2027-01-01",
+   "review_note": "Its food safety and sanitation records still need research.",
    "what_it_does": "Provides immunizations, tracks and treats infectious diseases, and handles food safety and environmental health.",
-   "data_collected": "Patient health information, cases of reportable diseases, and food and sanitation records.",
-   "how_collected": "Clinic visits, disease investigations and environmental health work.",
-   "data_source": "Patients, disease reports, and food and other facilities.",
-   "used_for": "Treating patients, stopping outbreaks and enforcing sanitation laws.",
+   "data_collected": "Patient health information and cases of reportable diseases.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "not_found_yet",
     "summary": "We have not found inspection results online. Board of Health meeting dates are posted."
@@ -549,8 +550,8 @@
    "what_it_does": "Runs city services for the county seat, including police, fire, public works, parks and building permits.",
    "data_collected": "Building and floodplain permit applications, contractor registrations, and the city’s own financial records.",
    "how_collected": "Application forms, drawings and copies of licenses and insurance.",
-   "data_source": "Property owners, builders and contractors, plus the city’s own departments.",
-   "used_for": "Checking that building work meets code, and managing city money.",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "online",
     "summary": "Audit reports for fiscal years 2016 to 2025 and pension reports are posted. We have not found permit records online.",
@@ -591,7 +592,7 @@
     "https://www.epa.gov/system/files/documents/2024-06/raleigh-county_solutionsplan.pdf",
     "https://code.wvlegislature.gov/16-13A-1/"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "Provides sewer service and runs a wastewater treatment plant in Ury.",
    "data_collected": "not_found_yet",
    "how_collected": "not_found_yet",
@@ -635,7 +636,7 @@
     "https://www.regiononepdc.org/_files/ugd/a7c277_d6f67a4853fa4fa0bb0f772960f138d4.pdf",
     "https://code.wvlegislature.gov/16-13A-1/"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "A public utility district in the Beckley area. Which services it provides still needs checking.",
    "data_collected": "not_found_yet",
    "how_collected": "not_found_yet",
@@ -726,9 +727,9 @@
    ],
    "last_checked": "2027-01-01",
    "what_it_does": "Runs the county’s public schools, including buildings, staff and buses.",
-   "data_collected": "Student enrollment, attendance and school financial records.",
-   "how_collected": "Families enroll students through the district’s site. Schools keep attendance.",
-   "data_source": "Families, students and schools.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
    "used_for": "Running schools. Attendance can also decide whether a small elementary school closes.",
    "where_public": {
     "status": "online",
@@ -768,7 +769,7 @@
    "source_urls": [
     "https://raleighcounty.gov"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "review_note": "The county’s site names this office. What it does still needs research.",
    "what_it_does": "not_found_yet",
    "data_collected": "not_found_yet",
@@ -812,7 +813,7 @@
    "source_urls": [
     "https://raleighcounty.gov"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "review_note": "The county’s site names this office. What it does still needs research.",
    "what_it_does": "not_found_yet",
    "data_collected": "not_found_yet",
@@ -858,12 +859,12 @@
     "https://code.wvlegislature.gov/51-4-2/",
     "https://www.courtswv.gov/court-record-access"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "Keeps the circuit court’s files and provides copies.",
-   "data_collected": "Court filings and case papers.",
-   "how_collected": "Papers are filed with the clerk as a case moves along.",
-   "data_source": "People and lawyers involved in a case.",
-   "used_for": "Running court cases and keeping the record of them.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "online",
     "summary": "Circuit court records from all 55 counties can be searched online. Court papers are also open to inspect unless another law says otherwise.",
@@ -904,12 +905,12 @@
     "https://www.courtswv.gov/lower-courts/circuit-courts",
     "https://www.courtswv.gov/court-record-access"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "Hears felonies, larger civil cases and appeals from lower courts. Raleigh County is the 14th Judicial Circuit.",
-   "data_collected": "Case filings, evidence and rulings.",
-   "how_collected": "Filed by the people involved and recorded in court.",
-   "data_source": "People, lawyers and agencies involved in a case.",
-   "used_for": "Deciding cases.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "online",
     "summary": "Circuit court records from all 55 counties can be searched online.",
@@ -950,12 +951,12 @@
     "https://code.wvlegislature.gov/39-1-2/",
     "https://code.wvlegislature.gov/7-1-3/"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "Records deeds, contracts and other legal papers for the county.",
    "data_collected": "Deeds, deeds of trust, contracts and powers of attorney.",
-   "how_collected": "People bring in signed papers that have been acknowledged or witnessed.",
-   "data_source": "Buyers, sellers, lenders and others recording a document.",
-   "used_for": "Keeping an official record of who signed what, including who owns property.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "not_found_yet",
     "summary": "We have not found a public source yet."
@@ -995,11 +996,11 @@
     "https://code.wvlegislature.gov/7-1-3/",
     "https://code.wvlegislature.gov/16-13A-2/"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "Runs the county’s business affairs, including its budget and levies. It also oversees wills and estates, and creates public service districts.",
    "data_collected": "Wills, estate settlements and other papers filed with the county.",
-   "how_collected": "People and estates file them with the county through the county clerk.",
-   "data_source": "People, estates and organizations with business before the county.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
    "used_for": "not_found_yet",
    "where_public": {
     "status": "not_found_yet",
@@ -1038,7 +1039,7 @@
    "source_urls": [
     "https://raleighcounty.gov"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "review_note": "The county’s site names this office. What it does still needs research.",
    "what_it_does": "not_found_yet",
    "data_collected": "not_found_yet",
@@ -1082,7 +1083,7 @@
    "source_urls": [
     "https://raleighcounty.gov"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "review_note": "The county’s site names this office. What it does still needs research.",
    "what_it_does": "not_found_yet",
    "data_collected": "not_found_yet",
@@ -1128,12 +1129,12 @@
     "https://www.courtswv.gov/lower-courts/magistrate-courts",
     "https://www.courtswv.gov/court-record-access"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "Hears misdemeanors and civil cases of $20,000 or less. It also handles early steps in felony cases, warrants and emergency protective orders.",
-   "data_collected": "Complaints, warrants, bail and case filings.",
-   "how_collected": "Filed by police and the people involved.",
-   "data_source": "Police, and people with a case.",
-   "used_for": "Deciding smaller cases and the first steps of serious ones.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "online",
     "summary": "Magistrate case information from all 55 counties can be searched online.",
@@ -1172,7 +1173,7 @@
    "source_urls": [
     "https://raleighcounty.gov"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "review_note": "The county’s site names this office. What it does still needs research.",
    "what_it_does": "not_found_yet",
    "data_collected": "not_found_yet",
@@ -1216,7 +1217,7 @@
    "source_urls": [
     "https://raleighcounty.gov"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "review_note": "The county’s site names this office. What it does still needs research.",
    "what_it_does": "not_found_yet",
    "data_collected": "not_found_yet",
@@ -1260,8 +1261,8 @@
    "source_urls": [
     "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county"
    ],
-   "last_checked": "2027-01-01",
-   "what_it_does": "Supervises people placed on probation by the courts.",
+   "last_checked": "2026-12-31",
+   "what_it_does": "not_found_yet",
    "data_collected": "not_found_yet",
    "how_collected": "not_found_yet",
    "data_source": "not_found_yet",
@@ -1304,12 +1305,12 @@
     "https://raleighcounty.gov",
     "https://code.wvlegislature.gov/7-4-1/"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "Prosecutes crimes in the county and handles civil cases for the state and the county school board.",
    "data_collected": "Reports of crimes committed in the county.",
-   "how_collected": "Public officers must report criminal offenses to the office.",
-   "data_source": "Public officers.",
-   "used_for": "Deciding on and carrying out prosecutions.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "not_found_yet",
     "summary": "We have not found a public source yet."
@@ -1394,11 +1395,12 @@
     "https://code.wvlegislature.gov/11A-1-4/",
     "https://raleighcountyassessor.com/"
    ],
-   "last_checked": "2027-01-01",
-   "what_it_does": "Collects every tax levied in the county, as its treasurer. The office also handles law enforcement.",
-   "data_collected": "Property tax bills and payments. Law enforcement records have not been researched yet.",
+   "last_checked": "2026-12-31",
+   "review_note": "The office’s law enforcement work and records still need research.",
+   "what_it_does": "Collects every tax levied in the county, as its treasurer.",
+   "data_collected": "Property tax bills and payments.",
    "how_collected": "not_found_yet",
-   "data_source": "Property values come from the assessor.",
+   "data_source": "not_found_yet",
    "used_for": "Collecting property taxes.",
    "where_public": {
     "status": "online",
@@ -1441,12 +1443,12 @@
     "https://swmb.wv.gov/swa-contacts",
     "https://code.wvlegislature.gov/22C-4-3/"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "Runs the landfill and recycling center in Beckley, and a litter control program.",
    "data_collected": "Litter and illegal dumping cases, violation notices, citations, warrants, and the weight of trash and number of tires cleaned up.",
    "how_collected": "not_found_yet",
-   "data_source": "Its own litter control work.",
-   "used_for": "Tracking litter enforcement and cleanup.",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "online",
     "summary": "A report is posted each month.",
@@ -1485,7 +1487,7 @@
    "source_urls": [
     "https://raleighcounty.gov"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "review_note": "The county’s site names this office. What it does still needs research.",
    "what_it_does": "not_found_yet",
    "data_collected": "not_found_yet",
@@ -1529,7 +1531,7 @@
     "https://raleighcounty.gov",
     "https://www.regiononepdc.org/_files/ugd/a7c277_d6f67a4853fa4fa0bb0f772960f138d4.pdf"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "Governs the town of Lester.",
    "data_collected": "not_found_yet",
    "how_collected": "not_found_yet",
@@ -1573,7 +1575,7 @@
     "https://local.wv.gov/Mabscott/Pages/ElectedOfficials.aspx",
     "https://raleighcounty.gov"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "Governs the town of Mabscott, next to Beckley.",
    "data_collected": "not_found_yet",
    "how_collected": "not_found_yet",
@@ -1662,12 +1664,12 @@
     "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county",
     "https://www.courtswv.gov/lower-courts/family-courts"
    ],
-   "last_checked": "2027-01-01",
+   "last_checked": "2026-12-31",
    "what_it_does": "Hears divorce, parenting, paternity and family support cases, and final hearings on civil domestic violence petitions.",
-   "data_collected": "Case filings and rulings about families.",
-   "how_collected": "Filed by the people involved and recorded in court.",
-   "data_source": "Families and their lawyers.",
-   "used_for": "Deciding family cases.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "not_found_yet",
     "summary": "We have not found a public source yet."
@@ -1714,9 +1716,9 @@
    "last_checked": "2027-01-01",
    "what_it_does": "Plans and helps fund projects such as water, sewer, housing and industry across six counties and 27 municipalities.",
    "data_collected": "Population figures, utility maps and lists of public assets.",
-   "how_collected": "Mapping and GPS surveys, as a service to local governments and private clients.",
+   "how_collected": "not_found_yet",
    "data_source": "not_found_yet",
-   "used_for": "Regional planning, and applying for project funding.",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "online",
     "summary": "Regional plans and meeting notices have their own pages on its site.",
@@ -1760,7 +1762,7 @@
    "data_collected": "License holders, license type, status and address.",
    "how_collected": "not_found_yet",
    "data_source": "not_found_yet",
-   "used_for": "Licensing alcohol sales.",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "online",
     "summary": "Licenses can be searched online.",
@@ -1892,7 +1894,7 @@
    "data_collected": "Boil water orders by county, and drinking water tests, violations and enforcement.",
    "how_collected": "not_found_yet",
    "data_source": "not_found_yet",
-   "used_for": "Warning people when water may not be safe to drink.",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "online",
     "summary": "Active and lifted boil water orders are listed by county.",
@@ -1936,7 +1938,7 @@
    "data_collected": "Child care providers by county, type and city, with monitoring checklists.",
    "how_collected": "not_found_yet",
    "data_source": "not_found_yet",
-   "used_for": "Checking on child care providers.",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "online",
     "summary": "Providers can be searched by county.",
@@ -2068,7 +2070,7 @@
    "data_collected": "Live rainfall and stream levels.",
    "how_collected": "not_found_yet",
    "data_source": "not_found_yet",
-   "used_for": "Flood warnings.",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "online",
     "summary": "Gauge readings are shown live.",
@@ -2112,7 +2114,7 @@
    "data_collected": "Facility licenses and inspection findings.",
    "how_collected": "not_found_yet",
    "data_source": "not_found_yet",
-   "used_for": "Licensing health facilities.",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "online",
     "summary": "Facilities can be looked up online.",
@@ -2288,7 +2290,7 @@
    "data_collected": "Fire safety inspection results.",
    "how_collected": "not_found_yet",
    "data_source": "not_found_yet",
-   "used_for": "Enforcing fire safety rules.",
+   "used_for": "not_found_yet",
    "where_public": {
     "status": "not_published_online",
     "summary": "The site takes inspection requests, but we found no results on it.",

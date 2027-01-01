@@ -1,0 +1,35 @@
+# Copy this to government/counties/<county>/bodies/<id>.yaml, or to government/regional/ or
+# government/statewide/. Leave not_found_yet wherever you haven't found the answer on a page
+# you list in source_urls. Every field is explained in schema/body.schema.json.
+id: example-body
+name: Example Body
+counties:
+- raleigh
+category: county_offices
+level: county
+tie: local
+official_website: https://example.gov/
+source_urls:
+- https://example.gov/the-page-you-read
+last_checked: "2027-01-01"
+what_it_does: not_found_yet
+data_collected: not_found_yet
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
+where_public:
+  status: not_found_yet
+  summary: We have not found a public source yet.
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: Not found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: Not found yet.
+  made_public:
+    status: not_found_yet
+    summary: Not found yet.
+  sold:
+    status: not_found_yet
+    summary: Not found yet.

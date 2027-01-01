@@ -11,13 +11,13 @@ source_urls:
 - https://raleigh-swa.org/privacy-policy-2/
 - https://swmb.wv.gov/swa-contacts
 - https://code.wvlegislature.gov/22C-4-3/
-last_checked: '2027-01-01'
+last_checked: '2026-12-31'
 what_it_does: Runs the landfill and recycling center in Beckley, and a litter control program.
 data_collected: Litter and illegal dumping cases, violation notices, citations, warrants, and
   the weight of trash and number of tires cleaned up.
 how_collected: not_found_yet
-data_source: Its own litter control work.
-used_for: Tracking litter enforcement and cleanup.
+data_source: not_found_yet
+used_for: not_found_yet
 where_public:
   status: online
   summary: A report is posted each month.

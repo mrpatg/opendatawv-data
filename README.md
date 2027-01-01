@@ -38,6 +38,10 @@ Each body says what it does, what data it collects, how, from where, what it's u
 - `review_note` says what still needs checking in an entry.
 - Officeholder and staff names are left out.
 
+## How it's collected
+
+[COLLECTING.md](COLLECTING.md) says where each dataset came from and how to repeat it. Population and the outlines are rebuilt by scripts in [`scripts/collect/`](scripts/collect). The source list and county data were researched by hand.
+
 ## Fixing or adding something
 
 Open an issue, or email [contact@opendatawv.com](mailto:contact@opendatawv.com). To send a change yourself:
