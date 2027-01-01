@@ -1,0 +1,35 @@
+id: raleigh-county-psd
+name: Raleigh County Public Service District
+counties:
+- raleigh
+category: water_sewer_waste
+level: county
+tie: local
+regulated_by: West Virginia Public Service Commission
+official_website: https://raleighcountypsd.com/
+source_urls:
+- https://www.epa.gov/system/files/documents/2024-06/raleigh-county_solutionsplan.pdf
+- https://www.lootpress.com/raleigh-county-psd-proposes-major-water-system-upgrades-plans-rate-increase/
+last_checked: '2027-01-01'
+review_note: We could not open the district’s own site. Its data practices still need research.
+what_it_does: Supplies drinking water to communities in the county, including Amigo and Rhodell.
+data_collected: not_found_yet
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
+where_public:
+  status: not_found_yet
+  summary: We could not open the district’s own site to check what it publishes.
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: Not found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: Not found yet.
+  made_public:
+    status: not_found_yet
+    summary: Not found yet.
+  sold:
+    status: not_found_yet
+    summary: Not found yet.

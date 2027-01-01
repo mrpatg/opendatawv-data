@@ -16,6 +16,7 @@
     "official_website": {"$ref": "#/$defs/url"},
     "source_urls": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/url"}},
     "last_checked": {"type": "string", "format": "date"},
+    "review_note": {"type": "string", "minLength": 1, "description": "What still needs checking in this entry."},
     "what_it_does": {"$ref": "#/$defs/answer"},
     "data_collected": {"$ref": "#/$defs/answer"},
     "how_collected": {"$ref": "#/$defs/answer"},

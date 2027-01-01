@@ -134,6 +134,11 @@ def main():
         if {(r["fips"], r["county"] + " County") for r in pop} != {(c["fips"], c["name"]) for c in gov["counties"]}:
             fail(data / "population", "counties do not match government/counties")
 
+    path = data / "outlines/outlines.json"
+    shapes = json.loads(path.read_text(encoding="utf-8"))["counties"]
+    if {(s["id"], s["fips"]) for s in shapes} != {(c["id"], c["fips"]) for c in gov["counties"]}:
+        fail(path, "counties do not match government/counties")
+
     if not errors:
         for path, value in out.items():
             text = json.dumps(value, indent=1, ensure_ascii=False) + "\n"

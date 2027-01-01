@@ -1,0 +1,39 @@
+id: raleigh-county-sheriff
+name: Raleigh County Sheriff
+counties:
+- raleigh
+category: county_offices
+level: county
+tie: local
+official_website: https://raleighcounty.gov
+source_urls:
+- https://raleighcounty.gov
+- https://code.wvlegislature.gov/11A-1-4/
+- https://raleighcountyassessor.com/
+last_checked: '2027-01-01'
+what_it_does: Collects every tax levied in the county, as its treasurer. The office also handles
+  law enforcement.
+data_collected: Property tax bills and payments. Law enforcement records have not been researched
+  yet.
+how_collected: not_found_yet
+data_source: Property values come from the assessor.
+used_for: Collecting property taxes.
+where_public:
+  status: online
+  summary: Tax bills can be viewed, paid and printed on Raleigh County Tax Online, linked from
+    the sheriff’s page.
+  direct_url: https://raleighcounty.gov
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

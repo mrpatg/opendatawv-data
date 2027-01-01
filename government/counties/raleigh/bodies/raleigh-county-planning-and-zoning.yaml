@@ -1,0 +1,34 @@
+id: raleigh-county-planning-and-zoning
+name: Raleigh County Planning and Zoning
+counties:
+- raleigh
+category: county_offices
+level: county
+tie: local
+official_website: https://raleighcounty.gov
+source_urls:
+- https://raleighcounty.gov
+last_checked: '2027-01-01'
+review_note: The county’s site names this office. What it does still needs research.
+what_it_does: not_found_yet
+data_collected: not_found_yet
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
+where_public:
+  status: not_found_yet
+  summary: We have not found a public source yet.
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: not_found_yet
+    summary: Not checked yet.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

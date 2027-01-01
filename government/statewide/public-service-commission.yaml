@@ -1,0 +1,34 @@
+id: public-service-commission
+name: Public Service Commission
+counties:
+- all
+category: state_agencies
+level: state
+tie: statewide
+source_urls:
+- https://www.wv.gov/agencies/public-service-commission
+- https://code.wvlegislature.gov/16-13A-1/
+last_checked: '2026-12-30'
+what_it_does: Regulates utilities, including rates, and oversees public service districts.
+data_collected: Utility case filings and orders.
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
+where_public:
+  status: not_found_yet
+  summary: The agency page is linked here. We have not found its case search yet.
+  direct_url: https://www.wv.gov/agencies/public-service-commission
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: not_found_yet
+    summary: Not checked yet.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

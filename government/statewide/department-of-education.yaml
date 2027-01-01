@@ -1,0 +1,35 @@
+id: department-of-education
+name: Department of Education
+counties:
+- all
+category: state_agencies
+level: state
+tie: statewide
+source_urls:
+- https://wvde.us/data-school-improvement/education-data
+- https://www.wv.gov/agencies
+last_checked: '2026-12-30'
+what_it_does: Gives public schools and districts guidance and resources for kindergarten through
+  12th grade.
+data_collected: Enrollment, test results and graduation rates by school.
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
+where_public:
+  status: online
+  summary: School results are shown on its dashboards.
+  direct_url: https://wvde.us/data-school-improvement/education-data
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

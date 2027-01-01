@@ -1,0 +1,35 @@
+id: raleigh-county-clerk
+name: Raleigh County Clerk
+counties:
+- raleigh
+category: county_offices
+level: county
+tie: local
+official_website: https://raleighcounty.gov
+source_urls:
+- https://raleighcounty.gov
+- https://code.wvlegislature.gov/39-1-2/
+- https://code.wvlegislature.gov/7-1-3/
+last_checked: '2027-01-01'
+what_it_does: Records deeds, contracts and other legal papers for the county.
+data_collected: Deeds, deeds of trust, contracts and powers of attorney.
+how_collected: People bring in signed papers that have been acknowledged or witnessed.
+data_source: Buyers, sellers, lenders and others recording a document.
+used_for: Keeping an official record of who signed what, including who owns property.
+where_public:
+  status: not_found_yet
+  summary: We have not found a public source yet.
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: not_found_yet
+    summary: Not checked yet.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

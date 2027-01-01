@@ -1,0 +1,33 @@
+id: town-of-sophia
+name: Town of Sophia
+counties:
+- raleigh
+category: cities_and_towns
+level: municipal
+tie: local
+official_website: https://local.wv.gov/Sophia/Pages/about.aspx
+source_urls:
+- https://local.wv.gov/Sophia/Pages/EmergencyServices.aspx
+last_checked: '2027-01-01'
+what_it_does: Runs town services, including police, fire and an ambulance service.
+data_collected: not_found_yet
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
+where_public:
+  status: not_found_yet
+  summary: We have not found a public source yet.
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: not_found_yet
+    summary: Not checked yet.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

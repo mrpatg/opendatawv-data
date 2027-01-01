@@ -1,0 +1,35 @@
+id: raleigh-county-prosecuting-attorney
+name: Raleigh County Prosecuting Attorney
+counties:
+- raleigh
+category: county_offices
+level: county
+tie: local
+official_website: https://raleighcounty.gov
+source_urls:
+- https://raleighcounty.gov
+- https://code.wvlegislature.gov/7-4-1/
+last_checked: '2027-01-01'
+what_it_does: Prosecutes crimes in the county and handles civil cases for the state and the
+  county school board.
+data_collected: Reports of crimes committed in the county.
+how_collected: Public officers must report criminal offenses to the office.
+data_source: Public officers.
+used_for: Deciding on and carrying out prosecutions.
+where_public:
+  status: not_found_yet
+  summary: We have not found a public source yet.
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: not_found_yet
+    summary: Not checked yet.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

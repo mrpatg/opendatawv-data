@@ -1,0 +1,34 @@
+id: office-of-inspector-general
+name: Office of Inspector General
+counties:
+- all
+category: state_agencies
+level: state
+tie: statewide
+source_urls:
+- https://ohflac.wvdhhr.org/
+last_checked: '2026-12-30'
+review_note: What this agency does has not been checked against a source yet.
+what_it_does: not_found_yet
+data_collected: Facility licenses and inspection findings.
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: Licensing health facilities.
+where_public:
+  status: online
+  summary: Facilities can be looked up online.
+  direct_url: https://ohflac.wvdhhr.org/
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

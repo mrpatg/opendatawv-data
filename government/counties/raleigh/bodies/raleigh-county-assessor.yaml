@@ -1,0 +1,37 @@
+id: raleigh-county-assessor
+name: Raleigh County Assessor
+counties:
+- raleigh
+category: county_offices
+level: county
+tie: local
+official_website: https://raleighcountyassessor.com/
+source_urls:
+- https://raleighcountyassessor.com/
+- https://code.wvlegislature.gov/11-3-2/
+last_checked: '2027-01-01'
+what_it_does: Sets the taxable value of real estate and personal property, such as vehicles
+  and equipment.
+data_collected: Descriptions and estimated values of the property people and businesses own.
+how_collected: Each year, starting July 1, owners fill in property lists. The assessor then
+  decides the final value.
+data_source: Property owners, and people who hold property for someone else.
+used_for: Building the county’s land and personal property books, which taxes are based on.
+where_public:
+  status: online
+  summary: Real property information and tax maps are online, behind a disclaimer page.
+  direct_url: https://raleighcountyassessor.com/
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

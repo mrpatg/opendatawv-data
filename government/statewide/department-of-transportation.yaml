@@ -1,0 +1,34 @@
+id: department-of-transportation
+name: Department of Transportation
+counties:
+- all
+category: state_agencies
+level: state
+tie: statewide
+source_urls:
+- https://data-wvdot.opendata.arcgis.com/
+- https://www.wv.gov/agencies
+last_checked: '2026-12-30'
+what_it_does: Runs the state’s highways, motor vehicles, public transit and aeronautics divisions.
+data_collected: Roads, bridges, traffic counts, rail crossings and road closures.
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
+where_public:
+  status: online
+  summary: Map layers are on its open data site. WV 511 lists current closures.
+  direct_url: https://data-wvdot.opendata.arcgis.com/
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

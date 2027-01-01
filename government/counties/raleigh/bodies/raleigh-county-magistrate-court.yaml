@@ -1,0 +1,37 @@
+id: raleigh-county-magistrate-court
+name: Raleigh County Magistrate Court
+counties:
+- raleigh
+category: courts
+level: county
+tie: local
+official_website: https://www.courtswv.gov/public-resources/court-information-county/raleigh_county
+source_urls:
+- https://www.courtswv.gov/public-resources/court-information-county/raleigh_county
+- https://www.courtswv.gov/lower-courts/magistrate-courts
+- https://www.courtswv.gov/court-record-access
+last_checked: '2027-01-01'
+what_it_does: Hears misdemeanors and civil cases of $20,000 or less. It also handles early steps
+  in felony cases, warrants and emergency protective orders.
+data_collected: Complaints, warrants, bail and case filings.
+how_collected: Filed by police and the people involved.
+data_source: Police, and people with a case.
+used_for: Deciding smaller cases and the first steps of serious ones.
+where_public:
+  status: online
+  summary: Magistrate case information from all 55 counties can be searched online.
+  direct_url: https://mcrsearch.courtswv.gov/
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

@@ -1,0 +1,32 @@
+id: beckley-housing-authority
+name: Beckley Housing Authority
+counties:
+- raleigh
+category: health_and_housing
+level: municipal
+tie: local
+source_urls:
+- https://www.regiononepdc.org/_files/ugd/a7c277_d6f67a4853fa4fa0bb0f772960f138d4.pdf
+last_checked: '2027-01-01'
+what_it_does: Provides public housing in Beckley. The details of its programs still need checking.
+data_collected: not_found_yet
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
+where_public:
+  status: not_found_yet
+  summary: We have not found a public source yet.
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: not_found_yet
+    summary: Not checked yet.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

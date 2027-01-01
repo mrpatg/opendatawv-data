@@ -1,0 +1,34 @@
+id: beckley-sanitary-board
+name: Beckley Sanitary Board
+counties:
+- raleigh
+category: water_sewer_waste
+level: municipal
+tie: local
+official_website: https://beckley.gov/sanitary-board/
+source_urls:
+- https://beckley.gov/finance-department/
+last_checked: '2027-01-01'
+what_it_does: The City of Beckley’s sanitary board. The details of its services still need checking.
+data_collected: not_found_yet
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
+where_public:
+  status: online
+  summary: Its audit reports for fiscal years 2016 to 2025 are posted by the city.
+  direct_url: https://beckley.gov/finance-department/
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

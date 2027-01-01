@@ -1,0 +1,34 @@
+id: department-of-human-services
+name: Department of Human Services
+counties:
+- all
+category: state_agencies
+level: state
+tie: statewide
+source_urls:
+- https://www.wvdhhr.org/bcf/ece/cccenters/ecewvisearch.asp
+last_checked: '2026-12-30'
+review_note: What this agency does has not been checked against a source yet.
+what_it_does: not_found_yet
+data_collected: Child care providers by county, type and city, with monitoring checklists.
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: Checking on child care providers.
+where_public:
+  status: online
+  summary: Providers can be searched by county.
+  direct_url: https://www.wvdhhr.org/bcf/ece/cccenters/ecewvisearch.asp
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

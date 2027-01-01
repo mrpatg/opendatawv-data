@@ -8,11 +8,12 @@ OpenDataWV is an independent project. It is not affiliated with the State of Wes
 
 | Data | Files | Where it stands |
 | --- | --- | --- |
-| Who governs each county | [`government/`](government) | Just started. All 55 counties are listed; each one's status says whether its public bodies have been added. |
+| Who governs each county | [`government/`](government) | Started with Raleigh County, which is still a draft. Each county's status says how far along it is. |
 | Public data sources | [`datasets/data-sources/`](datasets/data-sources) | 32 sources run by public agencies, with a link and our status for each |
 | Population | [`datasets/population/`](datasets/population) | Every county in 2020, and the state at each census from 1910 to 2020 |
+| Outlines | [`datasets/outlines/`](datasets/outlines) | Simplified county and town shapes for drawing a map |
 
-Each dataset comes as CSV and JSON, except the county data, which is YAML plus one combined file, [`government/government.json`](government/government.json).
+Tables come as CSV and JSON. The county data is YAML plus one combined file, [`government/government.json`](government/government.json).
 
 ## What isn't here
 
@@ -34,6 +35,7 @@ Each body says what it does, what data it collects, how, from where, what it's u
 
 - Every body has at least one source link and the date it was last checked.
 - An answer we haven't found is written as `not_found_yet`. We don't guess.
+- `review_note` says what still needs checking in an entry.
 - Officeholder and staff names are left out.
 
 ## Fixing or adding something

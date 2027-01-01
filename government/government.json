@@ -292,8 +292,13 @@
    "id": "raleigh",
    "name": "Raleigh County",
    "fips": "54081",
-   "status": "not_started",
-   "status_note": "No public bodies have been added for this county yet."
+   "status": "in_progress",
+   "status_note": "This list is a draft and is not complete.",
+   "last_checked": "2027-01-01",
+   "notes": [
+    "Rhodell is left out. Local news reported that the County Commission voted to dissolve the town in May 2024, though Census maps still show it.",
+    "Still to check: the airport’s governing body, the county housing authority, and the Shady Spring, Bradley and Cool Ridge-Flat Top utility districts."
+   ]
   },
   {
    "id": "randolph",
@@ -394,5 +399,1964 @@
    "status_note": "No public bodies have been added for this county yet."
   }
  ],
- "bodies": []
+ "bodies": [
+  {
+   "id": "beckley-housing-authority",
+   "name": "Beckley Housing Authority",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "health_and_housing",
+   "level": "municipal",
+   "tie": "local",
+   "source_urls": [
+    "https://www.regiononepdc.org/_files/ugd/a7c277_d6f67a4853fa4fa0bb0f772960f138d4.pdf"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Provides public housing in Beckley. The details of its programs still need checking.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "beckley-sanitary-board",
+   "name": "Beckley Sanitary Board",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "water_sewer_waste",
+   "level": "municipal",
+   "tie": "local",
+   "official_website": "https://beckley.gov/sanitary-board/",
+   "source_urls": [
+    "https://beckley.gov/finance-department/"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "The City of Beckley’s sanitary board. The details of its services still need checking.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "online",
+    "summary": "Its audit reports for fiscal years 2016 to 2025 are posted by the city.",
+    "direct_url": "https://beckley.gov/finance-department/"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "beckley-raleigh-county-health-department",
+   "name": "Beckley-Raleigh County Health Department",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "health_and_housing",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://beckleyraleighhealthdept.org",
+   "source_urls": [
+    "https://beckleyraleighhealthdept.org",
+    "https://code.wvlegislature.gov/16-2-11/",
+    "https://npin.cdc.gov/organization/beckley-raleigh-county-health-department"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Provides immunizations, tracks and treats infectious diseases, and handles food safety and environmental health.",
+   "data_collected": "Patient health information, cases of reportable diseases, and food and sanitation records.",
+   "how_collected": "Clinic visits, disease investigations and environmental health work.",
+   "data_source": "Patients, disease reports, and food and other facilities.",
+   "used_for": "Treating patients, stopping outbreaks and enforcing sanitation laws.",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found inspection results online. Board of Health meeting dates are posted."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "The department posts a privacy notice, but we could not read it yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "city-of-beckley",
+   "name": "City of Beckley",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "cities_and_towns",
+   "level": "municipal",
+   "tie": "local",
+   "official_website": "https://beckley.gov/finance-department/",
+   "source_urls": [
+    "https://beckley.org/code-enforcement/building-permits-and-inspections/",
+    "https://beckley.gov/finance-department/"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Runs city services for the county seat, including police, fire, public works, parks and building permits.",
+   "data_collected": "Building and floodplain permit applications, contractor registrations, and the city’s own financial records.",
+   "how_collected": "Application forms, drawings and copies of licenses and insurance.",
+   "data_source": "Property owners, builders and contractors, plus the city’s own departments.",
+   "used_for": "Checking that building work meets code, and managing city money.",
+   "where_public": {
+    "status": "online",
+    "summary": "Audit reports for fiscal years 2016 to 2025 and pension reports are posted. We have not found permit records online.",
+    "direct_url": "https://beckley.gov/finance-department/"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "yes",
+     "summary": "The city sends its approved budget to the State Auditor.",
+     "url": "https://beckley.gov/finance-department/"
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "crab-orchard-macarthur-psd",
+   "name": "Crab Orchard-MacArthur Public Service District",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "water_sewer_waste",
+   "level": "county",
+   "tie": "local",
+   "regulated_by": "West Virginia Public Service Commission",
+   "source_urls": [
+    "https://www.epa.gov/system/files/documents/2024-06/raleigh-county_solutionsplan.pdf",
+    "https://code.wvlegislature.gov/16-13A-1/"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Provides sewer service and runs a wastewater treatment plant in Ury.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "north-beckley-psd",
+   "name": "North Beckley Public Service District",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "water_sewer_waste",
+   "level": "county",
+   "tie": "local",
+   "regulated_by": "West Virginia Public Service Commission",
+   "source_urls": [
+    "https://www.regiononepdc.org/_files/ugd/a7c277_d6f67a4853fa4fa0bb0f772960f138d4.pdf",
+    "https://code.wvlegislature.gov/16-13A-1/"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "A public utility district in the Beckley area. Which services it provides still needs checking.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-assessor",
+   "name": "Raleigh County Assessor",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcountyassessor.com/",
+   "source_urls": [
+    "https://raleighcountyassessor.com/",
+    "https://code.wvlegislature.gov/11-3-2/"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Sets the taxable value of real estate and personal property, such as vehicles and equipment.",
+   "data_collected": "Descriptions and estimated values of the property people and businesses own.",
+   "how_collected": "Each year, starting July 1, owners fill in property lists. The assessor then decides the final value.",
+   "data_source": "Property owners, and people who hold property for someone else.",
+   "used_for": "Building the county’s land and personal property books, which taxes are based on.",
+   "where_public": {
+    "status": "online",
+    "summary": "Real property information and tax maps are online, behind a disclaimer page.",
+    "direct_url": "https://raleighcountyassessor.com/"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-board-of-education",
+   "name": "Raleigh County Board of Education",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "schools",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://boe.rale.k12.wv.us/",
+   "source_urls": [
+    "https://boe.rale.k12.wv.us/page/rcsd-board-of-education",
+    "https://code.wvlegislature.gov/18-5-13/"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Runs the county’s public schools, including buildings, staff and buses.",
+   "data_collected": "Student enrollment, attendance and school financial records.",
+   "how_collected": "Families enroll students through the district’s site. Schools keep attendance.",
+   "data_source": "Families, students and schools.",
+   "used_for": "Running schools. Attendance can also decide whether a small elementary school closes.",
+   "where_public": {
+    "status": "online",
+    "summary": "The state Department of Education publishes enrollment, test results and graduation rates by school.",
+    "direct_url": "https://wvde.us/data-school-improvement/education-data"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-board-of-zoning-appeals",
+   "name": "Raleigh County Board of Zoning Appeals",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcounty.gov",
+   "source_urls": [
+    "https://raleighcounty.gov"
+   ],
+   "last_checked": "2027-01-01",
+   "review_note": "The county’s site names this office. What it does still needs research.",
+   "what_it_does": "not_found_yet",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-building-code-office",
+   "name": "Raleigh County Building Code Office",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcounty.gov",
+   "source_urls": [
+    "https://raleighcounty.gov"
+   ],
+   "last_checked": "2027-01-01",
+   "review_note": "The county’s site names this office. What it does still needs research.",
+   "what_it_does": "not_found_yet",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-circuit-clerk",
+   "name": "Raleigh County Circuit Clerk",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county",
+   "source_urls": [
+    "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county",
+    "https://code.wvlegislature.gov/51-4-2/",
+    "https://www.courtswv.gov/court-record-access"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Keeps the circuit court’s files and provides copies.",
+   "data_collected": "Court filings and case papers.",
+   "how_collected": "Papers are filed with the clerk as a case moves along.",
+   "data_source": "People and lawyers involved in a case.",
+   "used_for": "Running court cases and keeping the record of them.",
+   "where_public": {
+    "status": "online",
+    "summary": "Circuit court records from all 55 counties can be searched online. Court papers are also open to inspect unless another law says otherwise.",
+    "direct_url": "https://wvpass.courtswva.com"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-circuit-court",
+   "name": "Raleigh County Circuit Court",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "courts",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county",
+   "source_urls": [
+    "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county",
+    "https://www.courtswv.gov/lower-courts/circuit-courts",
+    "https://www.courtswv.gov/court-record-access"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Hears felonies, larger civil cases and appeals from lower courts. Raleigh County is the 14th Judicial Circuit.",
+   "data_collected": "Case filings, evidence and rulings.",
+   "how_collected": "Filed by the people involved and recorded in court.",
+   "data_source": "People, lawyers and agencies involved in a case.",
+   "used_for": "Deciding cases.",
+   "where_public": {
+    "status": "online",
+    "summary": "Circuit court records from all 55 counties can be searched online.",
+    "direct_url": "https://wvpass.courtswva.com"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-clerk",
+   "name": "Raleigh County Clerk",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcounty.gov",
+   "source_urls": [
+    "https://raleighcounty.gov",
+    "https://code.wvlegislature.gov/39-1-2/",
+    "https://code.wvlegislature.gov/7-1-3/"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Records deeds, contracts and other legal papers for the county.",
+   "data_collected": "Deeds, deeds of trust, contracts and powers of attorney.",
+   "how_collected": "People bring in signed papers that have been acknowledged or witnessed.",
+   "data_source": "Buyers, sellers, lenders and others recording a document.",
+   "used_for": "Keeping an official record of who signed what, including who owns property.",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-commission",
+   "name": "Raleigh County Commission",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcounty.gov",
+   "source_urls": [
+    "https://raleighcounty.gov",
+    "https://code.wvlegislature.gov/7-1-3/",
+    "https://code.wvlegislature.gov/16-13A-2/"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Runs the county’s business affairs, including its budget and levies. It also oversees wills and estates, and creates public service districts.",
+   "data_collected": "Wills, estate settlements and other papers filed with the county.",
+   "how_collected": "People and estates file them with the county through the county clerk.",
+   "data_source": "People, estates and organizations with business before the county.",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-community-corrections",
+   "name": "Raleigh County Community Corrections",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcounty.gov",
+   "source_urls": [
+    "https://raleighcounty.gov"
+   ],
+   "last_checked": "2027-01-01",
+   "review_note": "The county’s site names this office. What it does still needs research.",
+   "what_it_does": "not_found_yet",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-floodplain-management",
+   "name": "Raleigh County Floodplain Management",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcounty.gov",
+   "source_urls": [
+    "https://raleighcounty.gov"
+   ],
+   "last_checked": "2027-01-01",
+   "review_note": "The county’s site names this office. What it does still needs research.",
+   "what_it_does": "not_found_yet",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-magistrate-court",
+   "name": "Raleigh County Magistrate Court",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "courts",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county",
+   "source_urls": [
+    "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county",
+    "https://www.courtswv.gov/lower-courts/magistrate-courts",
+    "https://www.courtswv.gov/court-record-access"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Hears misdemeanors and civil cases of $20,000 or less. It also handles early steps in felony cases, warrants and emergency protective orders.",
+   "data_collected": "Complaints, warrants, bail and case filings.",
+   "how_collected": "Filed by police and the people involved.",
+   "data_source": "Police, and people with a case.",
+   "used_for": "Deciding smaller cases and the first steps of serious ones.",
+   "where_public": {
+    "status": "online",
+    "summary": "Magistrate case information from all 55 counties can be searched online.",
+    "direct_url": "https://mcrsearch.courtswv.gov/"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-parks-and-recreation",
+   "name": "Raleigh County Parks and Recreation",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcounty.gov",
+   "source_urls": [
+    "https://raleighcounty.gov"
+   ],
+   "last_checked": "2027-01-01",
+   "review_note": "The county’s site names this office. What it does still needs research.",
+   "what_it_does": "not_found_yet",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-planning-and-zoning",
+   "name": "Raleigh County Planning and Zoning",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcounty.gov",
+   "source_urls": [
+    "https://raleighcounty.gov"
+   ],
+   "last_checked": "2027-01-01",
+   "review_note": "The county’s site names this office. What it does still needs research.",
+   "what_it_does": "not_found_yet",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-probation",
+   "name": "Raleigh County Probation",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "courts",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county",
+   "source_urls": [
+    "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Supervises people placed on probation by the courts.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-prosecuting-attorney",
+   "name": "Raleigh County Prosecuting Attorney",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcounty.gov",
+   "source_urls": [
+    "https://raleighcounty.gov",
+    "https://code.wvlegislature.gov/7-4-1/"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Prosecutes crimes in the county and handles civil cases for the state and the county school board.",
+   "data_collected": "Reports of crimes committed in the county.",
+   "how_collected": "Public officers must report criminal offenses to the office.",
+   "data_source": "Public officers.",
+   "used_for": "Deciding on and carrying out prosecutions.",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-psd",
+   "name": "Raleigh County Public Service District",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "water_sewer_waste",
+   "level": "county",
+   "tie": "local",
+   "regulated_by": "West Virginia Public Service Commission",
+   "official_website": "https://raleighcountypsd.com/",
+   "source_urls": [
+    "https://www.epa.gov/system/files/documents/2024-06/raleigh-county_solutionsplan.pdf",
+    "https://www.lootpress.com/raleigh-county-psd-proposes-major-water-system-upgrades-plans-rate-increase/"
+   ],
+   "last_checked": "2027-01-01",
+   "review_note": "We could not open the district’s own site. Its data practices still need research.",
+   "what_it_does": "Supplies drinking water to communities in the county, including Amigo and Rhodell.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We could not open the district’s own site to check what it publishes."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "Not found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "Not found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not found yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "Not found yet."
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-sheriff",
+   "name": "Raleigh County Sheriff",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcounty.gov",
+   "source_urls": [
+    "https://raleighcounty.gov",
+    "https://code.wvlegislature.gov/11A-1-4/",
+    "https://raleighcountyassessor.com/"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Collects every tax levied in the county, as its treasurer. The office also handles law enforcement.",
+   "data_collected": "Property tax bills and payments. Law enforcement records have not been researched yet.",
+   "how_collected": "not_found_yet",
+   "data_source": "Property values come from the assessor.",
+   "used_for": "Collecting property taxes.",
+   "where_public": {
+    "status": "online",
+    "summary": "Tax bills can be viewed, paid and printed on Raleigh County Tax Online, linked from the sheriff’s page.",
+    "direct_url": "https://raleighcounty.gov"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-solid-waste-authority",
+   "name": "Raleigh County Solid Waste Authority",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "water_sewer_waste",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleigh-swa.org",
+   "source_urls": [
+    "https://raleigh-swa.org/november-2026/",
+    "https://raleigh-swa.org/privacy-policy-2/",
+    "https://swmb.wv.gov/swa-contacts",
+    "https://code.wvlegislature.gov/22C-4-3/"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Runs the landfill and recycling center in Beckley, and a litter control program.",
+   "data_collected": "Litter and illegal dumping cases, violation notices, citations, warrants, and the weight of trash and number of tires cleaned up.",
+   "how_collected": "not_found_yet",
+   "data_source": "Its own litter control work.",
+   "used_for": "Tracking litter enforcement and cleanup.",
+   "where_public": {
+    "status": "online",
+    "summary": "A report is posted each month.",
+    "direct_url": "https://raleigh-swa.org/november-2026/"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "Its website privacy policy describes no security measures."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "Not checked for its enforcement records. Its website sends comments to a spam checker."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "Its website privacy policy does not mention selling data.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "raleigh-county-stormwater-management",
+   "name": "Raleigh County Stormwater Management",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "county_offices",
+   "level": "county",
+   "tie": "local",
+   "official_website": "https://raleighcounty.gov",
+   "source_urls": [
+    "https://raleighcounty.gov"
+   ],
+   "last_checked": "2027-01-01",
+   "review_note": "The county’s site names this office. What it does still needs research.",
+   "what_it_does": "not_found_yet",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "town-of-lester",
+   "name": "Town of Lester",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "cities_and_towns",
+   "level": "municipal",
+   "tie": "local",
+   "source_urls": [
+    "https://raleighcounty.gov",
+    "https://www.regiononepdc.org/_files/ugd/a7c277_d6f67a4853fa4fa0bb0f772960f138d4.pdf"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Governs the town of Lester.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "town-of-mabscott",
+   "name": "Town of Mabscott",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "cities_and_towns",
+   "level": "municipal",
+   "tie": "local",
+   "official_website": "https://local.wv.gov/Mabscott/Pages/ElectedOfficials.aspx",
+   "source_urls": [
+    "https://local.wv.gov/Mabscott/Pages/ElectedOfficials.aspx",
+    "https://raleighcounty.gov"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Governs the town of Mabscott, next to Beckley.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "town-of-sophia",
+   "name": "Town of Sophia",
+   "counties": [
+    "raleigh"
+   ],
+   "category": "cities_and_towns",
+   "level": "municipal",
+   "tie": "local",
+   "official_website": "https://local.wv.gov/Sophia/Pages/about.aspx",
+   "source_urls": [
+    "https://local.wv.gov/Sophia/Pages/EmergencyServices.aspx"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Runs town services, including police, fire and an ambulance service.",
+   "data_collected": "not_found_yet",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "thirteenth-family-court-circuit",
+   "name": "13th Family Court Circuit",
+   "counties": [
+    "raleigh",
+    "summers",
+    "wyoming"
+   ],
+   "category": "courts",
+   "level": "regional",
+   "tie": "regional",
+   "official_website": "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county",
+   "source_urls": [
+    "https://www.courtswv.gov/public-resources/court-information-county/raleigh_county",
+    "https://www.courtswv.gov/lower-courts/family-courts"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Hears divorce, parenting, paternity and family support cases, and final hearings on civil domestic violence petitions.",
+   "data_collected": "Case filings and rulings about families.",
+   "how_collected": "Filed by the people involved and recorded in court.",
+   "data_source": "Families and their lawyers.",
+   "used_for": "Deciding family cases.",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "We have not found a public source yet."
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "region-one-planning-and-development-council",
+   "name": "Region One Planning and Development Council",
+   "counties": [
+    "mcdowell",
+    "mercer",
+    "monroe",
+    "raleigh",
+    "summers",
+    "wyoming"
+   ],
+   "category": "regional_bodies",
+   "level": "regional",
+   "tie": "regional",
+   "official_website": "https://www.regiononepdc.org",
+   "source_urls": [
+    "https://www.regiononepdc.org",
+    "https://www.regiononepdc.org/_files/ugd/a7c277_d6f67a4853fa4fa0bb0f772960f138d4.pdf"
+   ],
+   "last_checked": "2027-01-01",
+   "what_it_does": "Plans and helps fund projects such as water, sewer, housing and industry across six counties and 27 municipalities.",
+   "data_collected": "Population figures, utility maps and lists of public assets.",
+   "how_collected": "Mapping and GPS surveys, as a service to local governments and private clients.",
+   "data_source": "not_found_yet",
+   "used_for": "Regional planning, and applying for project funding.",
+   "where_public": {
+    "status": "online",
+    "summary": "Regional plans and meeting notices have their own pages on its site.",
+    "direct_url": "https://www.regiononepdc.org/plans"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "alcohol-beverage-control-administration",
+   "name": "Alcohol Beverage Control Administration",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://www.wvabca.com/licensesearch.aspx",
+    "https://www.wv.gov/agencies"
+   ],
+   "last_checked": "2026-12-30",
+   "what_it_does": "Licenses alcohol sellers, sells spirits at wholesale and enforces alcohol laws.",
+   "data_collected": "License holders, license type, status and address.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "Licensing alcohol sales.",
+   "where_public": {
+    "status": "online",
+    "summary": "Licenses can be searched online.",
+    "direct_url": "https://www.wvabca.com/licensesearch.aspx"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "department-of-education",
+   "name": "Department of Education",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://wvde.us/data-school-improvement/education-data",
+    "https://www.wv.gov/agencies"
+   ],
+   "last_checked": "2026-12-30",
+   "what_it_does": "Gives public schools and districts guidance and resources for kindergarten through 12th grade.",
+   "data_collected": "Enrollment, test results and graduation rates by school.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "online",
+    "summary": "School results are shown on its dashboards.",
+    "direct_url": "https://wvde.us/data-school-improvement/education-data"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "department-of-environmental-protection",
+   "name": "Department of Environmental Protection",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://dep.wv.gov/Data",
+    "https://www.wv.gov/agencies"
+   ],
+   "last_checked": "2026-12-30",
+   "what_it_does": "Works to protect and promote a healthy environment in the state.",
+   "data_collected": "Permits, well and production records, inspection letters and enforcement notices.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "online",
+    "summary": "The agency has its own search pages. We link to them and do not copy the records.",
+    "direct_url": "https://dep.wv.gov/Data"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "department-of-health",
+   "name": "Department of Health",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://oehsportal.wvdhhr.org/boilwater",
+    "https://www.wv.gov/agencies"
+   ],
+   "last_checked": "2026-12-30",
+   "what_it_does": "Promotes healthy behavior, works to limit public health crises and helps people get access to health resources.",
+   "data_collected": "Boil water orders by county, and drinking water tests, violations and enforcement.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "Warning people when water may not be safe to drink.",
+   "where_public": {
+    "status": "online",
+    "summary": "Active and lifted boil water orders are listed by county.",
+    "direct_url": "https://oehsportal.wvdhhr.org/boilwater"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "department-of-human-services",
+   "name": "Department of Human Services",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://www.wvdhhr.org/bcf/ece/cccenters/ecewvisearch.asp"
+   ],
+   "last_checked": "2026-12-30",
+   "review_note": "What this agency does has not been checked against a source yet.",
+   "what_it_does": "not_found_yet",
+   "data_collected": "Child care providers by county, type and city, with monitoring checklists.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "Checking on child care providers.",
+   "where_public": {
+    "status": "online",
+    "summary": "Providers can be searched by county.",
+    "direct_url": "https://www.wvdhhr.org/bcf/ece/cccenters/ecewvisearch.asp"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "department-of-transportation",
+   "name": "Department of Transportation",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://data-wvdot.opendata.arcgis.com/",
+    "https://www.wv.gov/agencies"
+   ],
+   "last_checked": "2026-12-30",
+   "what_it_does": "Runs the state’s highways, motor vehicles, public transit and aeronautics divisions.",
+   "data_collected": "Roads, bridges, traffic counts, rail crossings and road closures.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "online",
+    "summary": "Map layers are on its open data site. WV 511 lists current closures.",
+    "direct_url": "https://data-wvdot.opendata.arcgis.com/"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "division-of-natural-resources",
+   "name": "Division of Natural Resources",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://wvdnr.gov/fishing/fish-stocking/",
+    "https://www.wv.gov/agencies"
+   ],
+   "last_checked": "2026-12-30",
+   "what_it_does": "Runs long-term programs to conserve, develop and protect the state’s natural resources.",
+   "data_collected": "Waters stocked with fish.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "online",
+    "summary": "The stocking list is updated on business days in season.",
+    "direct_url": "https://wvdnr.gov/fishing/fish-stocking/"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "division-of-emergency-management",
+   "name": "Emergency Management Division",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://emd.wv.gov/iflows"
+   ],
+   "last_checked": "2026-12-30",
+   "review_note": "What this agency does has not been checked against a source yet.",
+   "what_it_does": "not_found_yet",
+   "data_collected": "Live rainfall and stream levels.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "Flood warnings.",
+   "where_public": {
+    "status": "online",
+    "summary": "Gauge readings are shown live.",
+    "direct_url": "https://emd.wv.gov/iflows"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "office-of-inspector-general",
+   "name": "Office of Inspector General",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://ohflac.wvdhhr.org/"
+   ],
+   "last_checked": "2026-12-30",
+   "review_note": "What this agency does has not been checked against a source yet.",
+   "what_it_does": "not_found_yet",
+   "data_collected": "Facility licenses and inspection findings.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "Licensing health facilities.",
+   "where_public": {
+    "status": "online",
+    "summary": "Facilities can be looked up online.",
+    "direct_url": "https://ohflac.wvdhhr.org/"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "public-service-commission",
+   "name": "Public Service Commission",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://www.wv.gov/agencies/public-service-commission",
+    "https://code.wvlegislature.gov/16-13A-1/"
+   ],
+   "last_checked": "2026-12-30",
+   "what_it_does": "Regulates utilities, including rates, and oversees public service districts.",
+   "data_collected": "Utility case filings and orders.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "not_found_yet",
+    "summary": "The agency page is linked here. We have not found its case search yet.",
+    "direct_url": "https://www.wv.gov/agencies/public-service-commission"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "not_found_yet",
+     "summary": "Not checked yet."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "secretary-of-state",
+   "name": "Secretary of State",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://sos.wv.gov/elections/election-data/historical-election-results-and-turnout",
+    "https://www.wv.gov/agencies"
+   ],
+   "last_checked": "2026-12-30",
+   "what_it_does": "Serves as chief election officer, and registers businesses and charities.",
+   "data_collected": "Election results, campaign finance reports and business registrations.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "online",
+    "summary": "Older election results are here. Campaign finance and businesses have separate search sites.",
+    "direct_url": "https://sos.wv.gov/elections/election-data/historical-election-results-and-turnout"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "state-auditor",
+   "name": "State Auditor",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://www.wvcheckbook.gov/about",
+    "https://www.wv.gov/agencies"
+   ],
+   "last_checked": "2026-12-30",
+   "what_it_does": "Keeps the state’s books, inspects the finances of public offices and oversees securities.",
+   "data_collected": "Vendor payments, budgets, pay totals and local spending.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "online",
+    "summary": "WV Checkbook shows state spending, and some county and city spending.",
+    "direct_url": "https://www.wvcheckbook.gov/about"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "fire-marshals-office",
+   "name": "State Fire Marshal’s Office",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://firemarshal.wv.gov/divisions/fire-life-safety-inspections",
+    "https://www.wv.gov/agencies"
+   ],
+   "last_checked": "2026-12-30",
+   "what_it_does": "Works on fire prevention and life safety.",
+   "data_collected": "Fire safety inspection results.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "Enforcing fire safety rules.",
+   "where_public": {
+    "status": "not_published_online",
+    "summary": "The site takes inspection requests, but we found no results on it.",
+    "direct_url": "https://firemarshal.wv.gov/divisions/fire-life-safety-inspections"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "no",
+     "summary": "No inspection results found on its site."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  },
+  {
+   "id": "state-police",
+   "name": "West Virginia State Police",
+   "counties": [
+    "all"
+   ],
+   "category": "state_agencies",
+   "level": "state",
+   "tie": "statewide",
+   "source_urls": [
+    "https://cde.ucr.cjis.gov/",
+    "https://www.wv.gov/agencies"
+   ],
+   "last_checked": "2026-12-30",
+   "what_it_does": "Provides law enforcement to residents and to other police agencies.",
+   "data_collected": "Yearly crime counts by police agency.",
+   "how_collected": "not_found_yet",
+   "data_source": "not_found_yet",
+   "used_for": "not_found_yet",
+   "where_public": {
+    "status": "online",
+    "summary": "The FBI publishes the state’s figures. We have not tested that site yet.",
+    "direct_url": "https://cde.ucr.cjis.gov/"
+   },
+   "data_governance": {
+    "kept_secure": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "shared_with_agencies": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet."
+    },
+    "made_public": {
+     "status": "partial",
+     "summary": "Some of it is published online."
+    },
+    "sold": {
+     "status": "not_found_yet",
+     "summary": "No statement found yet.",
+     "disclosure_required": "not_found_yet"
+    }
+   }
+  }
+ ]
 }

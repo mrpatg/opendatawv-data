@@ -1,0 +1,35 @@
+id: state-auditor
+name: State Auditor
+counties:
+- all
+category: state_agencies
+level: state
+tie: statewide
+source_urls:
+- https://www.wvcheckbook.gov/about
+- https://www.wv.gov/agencies
+last_checked: '2026-12-30'
+what_it_does: Keeps the state’s books, inspects the finances of public offices and oversees
+  securities.
+data_collected: Vendor payments, budgets, pay totals and local spending.
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: not_found_yet
+where_public:
+  status: online
+  summary: WV Checkbook shows state spending, and some county and city spending.
+  direct_url: https://www.wvcheckbook.gov/about
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

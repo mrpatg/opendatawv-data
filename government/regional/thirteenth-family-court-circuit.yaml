@@ -1,0 +1,37 @@
+id: thirteenth-family-court-circuit
+name: 13th Family Court Circuit
+counties:
+- raleigh
+- summers
+- wyoming
+category: courts
+level: regional
+tie: regional
+official_website: https://www.courtswv.gov/public-resources/court-information-county/raleigh_county
+source_urls:
+- https://www.courtswv.gov/public-resources/court-information-county/raleigh_county
+- https://www.courtswv.gov/lower-courts/family-courts
+last_checked: '2027-01-01'
+what_it_does: Hears divorce, parenting, paternity and family support cases, and final hearings
+  on civil domestic violence petitions.
+data_collected: Case filings and rulings about families.
+how_collected: Filed by the people involved and recorded in court.
+data_source: Families and their lawyers.
+used_for: Deciding family cases.
+where_public:
+  status: not_found_yet
+  summary: We have not found a public source yet.
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: not_found_yet
+    summary: Not checked yet.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

@@ -1,0 +1,36 @@
+id: raleigh-county-board-of-education
+name: Raleigh County Board of Education
+counties:
+- raleigh
+category: schools
+level: county
+tie: local
+official_website: https://boe.rale.k12.wv.us/
+source_urls:
+- https://boe.rale.k12.wv.us/page/rcsd-board-of-education
+- https://code.wvlegislature.gov/18-5-13/
+last_checked: '2027-01-01'
+what_it_does: Runs the county’s public schools, including buildings, staff and buses.
+data_collected: Student enrollment, attendance and school financial records.
+how_collected: Families enroll students through the district’s site. Schools keep attendance.
+data_source: Families, students and schools.
+used_for: Running schools. Attendance can also decide whether a small elementary school closes.
+where_public:
+  status: online
+  summary: The state Department of Education publishes enrollment, test results and graduation
+    rates by school.
+  direct_url: https://wvde.us/data-school-improvement/education-data
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

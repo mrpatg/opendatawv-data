@@ -1,0 +1,41 @@
+id: region-one-planning-and-development-council
+name: Region One Planning and Development Council
+counties:
+- mcdowell
+- mercer
+- monroe
+- raleigh
+- summers
+- wyoming
+category: regional_bodies
+level: regional
+tie: regional
+official_website: https://www.regiononepdc.org
+source_urls:
+- https://www.regiononepdc.org
+- https://www.regiononepdc.org/_files/ugd/a7c277_d6f67a4853fa4fa0bb0f772960f138d4.pdf
+last_checked: '2027-01-01'
+what_it_does: Plans and helps fund projects such as water, sewer, housing and industry across
+  six counties and 27 municipalities.
+data_collected: Population figures, utility maps and lists of public assets.
+how_collected: Mapping and GPS surveys, as a service to local governments and private clients.
+data_source: not_found_yet
+used_for: Regional planning, and applying for project funding.
+where_public:
+  status: online
+  summary: Regional plans and meeting notices have their own pages on its site.
+  direct_url: https://www.regiononepdc.org/plans
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

@@ -1,0 +1,37 @@
+id: raleigh-county-circuit-clerk
+name: Raleigh County Circuit Clerk
+counties:
+- raleigh
+category: county_offices
+level: county
+tie: local
+official_website: https://www.courtswv.gov/public-resources/court-information-county/raleigh_county
+source_urls:
+- https://www.courtswv.gov/public-resources/court-information-county/raleigh_county
+- https://code.wvlegislature.gov/51-4-2/
+- https://www.courtswv.gov/court-record-access
+last_checked: '2027-01-01'
+what_it_does: Keeps the circuit court’s files and provides copies.
+data_collected: Court filings and case papers.
+how_collected: Papers are filed with the clerk as a case moves along.
+data_source: People and lawyers involved in a case.
+used_for: Running court cases and keeping the record of them.
+where_public:
+  status: online
+  summary: Circuit court records from all 55 counties can be searched online. Court papers are
+    also open to inspect unless another law says otherwise.
+  direct_url: https://wvpass.courtswva.com
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

@@ -1,0 +1,37 @@
+id: beckley-raleigh-county-health-department
+name: Beckley-Raleigh County Health Department
+counties:
+- raleigh
+category: health_and_housing
+level: county
+tie: local
+official_website: https://beckleyraleighhealthdept.org
+source_urls:
+- https://beckleyraleighhealthdept.org
+- https://code.wvlegislature.gov/16-2-11/
+- https://npin.cdc.gov/organization/beckley-raleigh-county-health-department
+last_checked: '2027-01-01'
+what_it_does: Provides immunizations, tracks and treats infectious diseases, and handles food
+  safety and environmental health.
+data_collected: Patient health information, cases of reportable diseases, and food and sanitation
+  records.
+how_collected: Clinic visits, disease investigations and environmental health work.
+data_source: Patients, disease reports, and food and other facilities.
+used_for: Treating patients, stopping outbreaks and enforcing sanitation laws.
+where_public:
+  status: not_found_yet
+  summary: We have not found inspection results online. Board of Health meeting dates are posted.
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: The department posts a privacy notice, but we could not read it yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: not_found_yet
+    summary: Not checked yet.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

@@ -1,0 +1,35 @@
+id: department-of-health
+name: Department of Health
+counties:
+- all
+category: state_agencies
+level: state
+tie: statewide
+source_urls:
+- https://oehsportal.wvdhhr.org/boilwater
+- https://www.wv.gov/agencies
+last_checked: '2026-12-30'
+what_it_does: Promotes healthy behavior, works to limit public health crises and helps people
+  get access to health resources.
+data_collected: Boil water orders by county, and drinking water tests, violations and enforcement.
+how_collected: not_found_yet
+data_source: not_found_yet
+used_for: Warning people when water may not be safe to drink.
+where_public:
+  status: online
+  summary: Active and lifted boil water orders are listed by county.
+  direct_url: https://oehsportal.wvdhhr.org/boilwater
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: No statement found yet.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: No statement found yet.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: No statement found yet.
+    disclosure_required: not_found_yet

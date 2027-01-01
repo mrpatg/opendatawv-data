@@ -1,0 +1,38 @@
+id: raleigh-county-solid-waste-authority
+name: Raleigh County Solid Waste Authority
+counties:
+- raleigh
+category: water_sewer_waste
+level: county
+tie: local
+official_website: https://raleigh-swa.org
+source_urls:
+- https://raleigh-swa.org/november-2026/
+- https://raleigh-swa.org/privacy-policy-2/
+- https://swmb.wv.gov/swa-contacts
+- https://code.wvlegislature.gov/22C-4-3/
+last_checked: '2027-01-01'
+what_it_does: Runs the landfill and recycling center in Beckley, and a litter control program.
+data_collected: Litter and illegal dumping cases, violation notices, citations, warrants, and
+  the weight of trash and number of tires cleaned up.
+how_collected: not_found_yet
+data_source: Its own litter control work.
+used_for: Tracking litter enforcement and cleanup.
+where_public:
+  status: online
+  summary: A report is posted each month.
+  direct_url: https://raleigh-swa.org/november-2026/
+data_governance:
+  kept_secure:
+    status: not_found_yet
+    summary: Its website privacy policy describes no security measures.
+  shared_with_agencies:
+    status: not_found_yet
+    summary: Not checked for its enforcement records. Its website sends comments to a spam checker.
+  made_public:
+    status: partial
+    summary: Some of it is published online.
+  sold:
+    status: not_found_yet
+    summary: Its website privacy policy does not mention selling data.
+    disclosure_required: not_found_yet
