@@ -1,0 +1,471 @@
+{
+ "datasets": [
+  {
+   "id": "county-government",
+   "title": "County government bodies",
+   "short": "Public bodies, what each does and what data it collects",
+   "summary": "Public bodies that serve each county: what they do, what data they collect and where the public can see it.",
+   "coverage": "Raleigh County so far",
+   "status": "draft",
+   "updated": "2027-01-01",
+   "note": "This is a draft. Raleigh is the only county researched so far, and many answers still say not_found_yet.",
+   "sources": [
+    {
+     "name": "Each body’s own website, government directories and state law, linked in the source_urls field"
+    }
+   ],
+   "collected": {
+    "method": "hand",
+    "summary": "Researched and written with an AI assistant. COLLECTING.md has the details."
+   },
+   "permission": {
+    "basis": "own_work",
+    "detail": "Our own descriptions of public bodies. It holds none of their records, maps, logos or seals."
+   },
+   "license": {
+    "name": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Use it for anything, with no credit needed."
+   },
+   "example": {
+    "csv": "public-bodies.csv",
+    "json": "government.json",
+    "list": "bodies",
+    "fields": [
+     "name",
+     "level",
+     "counties",
+     "what_it_does"
+    ]
+   },
+   "files": [
+    {
+     "path": "government/public-bodies.csv",
+     "name": "public-bodies.csv",
+     "format": "csv",
+     "rows": 44,
+     "bytes": 19006,
+     "contents": "One row per body, with lists joined by semicolons"
+    },
+    {
+     "path": "government/government.json",
+     "name": "government.json",
+     "format": "json",
+     "rows": null,
+     "bytes": 69870,
+     "contents": "The same bodies with full notes, plus the status of all 55 counties"
+    }
+   ],
+   "fields": [
+    {
+     "name": "id",
+     "type": "text",
+     "description": "Short name that stays the same"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "description": "Full name"
+    },
+    {
+     "name": "level",
+     "type": "text",
+     "description": "Level of government",
+     "values": {
+      "state": "State",
+      "regional": "Serves several counties",
+      "county": "County",
+      "municipal": "City or town"
+     }
+    },
+    {
+     "name": "category",
+     "type": "text",
+     "description": "Type of body, such as schools, courts or county_offices"
+    },
+    {
+     "name": "counties",
+     "type": "list",
+     "description": "Counties it serves, or all"
+    },
+    {
+     "name": "what_it_does",
+     "type": "text",
+     "description": "What it does, in our own words, or not_found_yet"
+    },
+    {
+     "name": "data_collected",
+     "type": "text",
+     "description": "What data it holds, or not_found_yet"
+    },
+    {
+     "name": "how_collected",
+     "type": "text",
+     "description": "How it gets the data, or not_found_yet"
+    },
+    {
+     "name": "data_source",
+     "type": "text",
+     "description": "Where the data comes from, or not_found_yet"
+    },
+    {
+     "name": "used_for",
+     "type": "text",
+     "description": "Why it keeps the data, or not_found_yet"
+    },
+    {
+     "name": "where_public",
+     "type": "text",
+     "description": "Where the public can see the data",
+     "values": {
+      "online": "Online",
+      "on_request": "By asking",
+      "not_published_online": "It isn’t published online",
+      "not_found_yet": "We have not found the answer yet"
+     }
+    },
+    {
+     "name": "kept_secure",
+     "type": "text",
+     "description": "Whether the data is kept secure",
+     "values": {
+      "yes": "Yes",
+      "no": "No",
+      "partial": "Some of it",
+      "not_published_online": "The body keeps it but does not publish it online",
+      "not_found_yet": "We have not found the answer yet"
+     }
+    },
+    {
+     "name": "shared_with_agencies",
+     "type": "text",
+     "description": "Whether it’s shared with other agencies",
+     "values": {
+      "yes": "Yes",
+      "no": "No",
+      "partial": "Some of it",
+      "not_published_online": "The body keeps it but does not publish it online",
+      "not_found_yet": "We have not found the answer yet"
+     }
+    },
+    {
+     "name": "made_public",
+     "type": "text",
+     "description": "Whether it’s made public",
+     "values": {
+      "yes": "Yes",
+      "no": "No",
+      "partial": "Some of it",
+      "not_published_online": "The body keeps it but does not publish it online",
+      "not_found_yet": "We have not found the answer yet"
+     }
+    },
+    {
+     "name": "sold",
+     "type": "text",
+     "description": "Whether it’s sold",
+     "values": {
+      "yes": "Yes",
+      "no": "No",
+      "partial": "Some of it",
+      "not_published_online": "The body keeps it but does not publish it online",
+      "not_found_yet": "We have not found the answer yet"
+     }
+    },
+    {
+     "name": "official_website",
+     "type": "url",
+     "description": "Its website",
+     "may_be_blank": true
+    },
+    {
+     "name": "source_urls",
+     "type": "list",
+     "description": "The pages we read"
+    },
+    {
+     "name": "last_checked",
+     "type": "date",
+     "description": "When we last read those pages"
+    }
+   ],
+   "size": "44 bodies"
+  },
+  {
+   "id": "population",
+   "title": "Population",
+   "short": "Each county in 2020, and the state since 1910",
+   "summary": "People counted in each West Virginia county in 2020, and in the state at every census since 1910.",
+   "coverage": "All 55 counties",
+   "status": "ready",
+   "updated": "2027-01-01",
+   "sources": [
+    {
+     "name": "2020 Census redistricting file for West Virginia",
+     "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/West_Virginia/"
+    },
+    {
+     "name": "Census apportionment tables, 1910 to 2020",
+     "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/apportionment.csv"
+    }
+   ],
+   "collected": {
+    "method": "script",
+    "summary": "A script downloads both Census Bureau files and rewrites these tables.",
+    "script": "scripts/collect/population.py"
+   },
+   "permission": {
+    "basis": "public_domain",
+    "detail": "Work of the US Census Bureau, a federal agency. The Census Bureau does not endorse OpenDataWV."
+   },
+   "license": {
+    "name": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Use it for anything, with no credit needed."
+   },
+   "files": [
+    {
+     "path": "datasets/population/county-population-2020.csv",
+     "name": "county-population-2020.csv",
+     "format": "csv",
+     "rows": 55,
+     "bytes": 1095,
+     "contents": "One row per county"
+    },
+    {
+     "path": "datasets/population/county-population-2020.json",
+     "name": "county-population-2020.json",
+     "format": "json",
+     "rows": 55,
+     "bytes": 3880,
+     "contents": "The same rows as JSON"
+    },
+    {
+     "path": "datasets/population/state-population-1910-2020.csv",
+     "name": "state-population-1910-2020.csv",
+     "format": "csv",
+     "rows": 12,
+     "bytes": 172,
+     "contents": "One row per census"
+    },
+    {
+     "path": "datasets/population/state-population-1910-2020.json",
+     "name": "state-population-1910-2020.json",
+     "format": "json",
+     "rows": 12,
+     "bytes": 567,
+     "contents": "The same rows as JSON"
+    }
+   ],
+   "fields": [
+    {
+     "name": "fips",
+     "type": "text",
+     "description": "Five-digit county code: 54 for West Virginia, then three digits. Read it as text."
+    },
+    {
+     "name": "county",
+     "type": "text",
+     "description": "County name, without the word County"
+    },
+    {
+     "name": "year",
+     "type": "integer",
+     "description": "Census year, in the state file"
+    },
+    {
+     "name": "population",
+     "type": "integer",
+     "description": "People counted on census day"
+    }
+   ],
+   "size": "55 counties, 12 censuses"
+  },
+  {
+   "id": "outlines",
+   "title": "County and town outlines",
+   "short": "Simplified shapes for drawing a map",
+   "summary": "Simplified shapes of West Virginia’s counties and towns, for drawing a map on a screen.",
+   "coverage": "Statewide",
+   "size": "55 counties, 231 towns",
+   "status": "ready",
+   "updated": "2027-01-01",
+   "note": "These are not legal boundaries or GIS coordinates. Each shape is scaled to a drawing 10,000 units wide. Some towns shown, such as Rhodell, may no longer be incorporated.",
+   "sources": [
+    {
+     "name": "USGS National Boundary Dataset for West Virginia, published February 12, 2026, built from the Census Bureau’s 2025 TIGER/Line files",
+     "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GovtUnit/GPKG/GOVTUNIT_West_Virginia_State_GPKG.zip"
+    }
+   ],
+   "collected": {
+    "method": "script",
+    "summary": "A script downloads the USGS file, simplifies the shapes and scales them.",
+    "script": "scripts/collect/outlines.py"
+   },
+   "permission": {
+    "basis": "public_domain",
+    "detail": "Work of two federal agencies, the US Geological Survey and the Census Bureau. USGS lists no limits on use."
+   },
+   "license": {
+    "name": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "We don’t need credit. USGS asks for credit if you use the shapes."
+   },
+   "example": {
+    "json": "outlines.json",
+    "list": "counties",
+    "fields": [
+     "name",
+     "fips",
+     "d"
+    ]
+   },
+   "files": [
+    {
+     "path": "datasets/outlines/outlines.json",
+     "name": "outlines.json",
+     "format": "json",
+     "rows": null,
+     "bytes": 241708,
+     "contents": "A list of counties and a list of towns, with the drawing’s size"
+    }
+   ],
+   "fields": [
+    {
+     "name": "name",
+     "type": "text",
+     "description": "The county or town"
+    },
+    {
+     "name": "id",
+     "type": "text",
+     "description": "Counties only: short name, the same as its folder in government/counties"
+    },
+    {
+     "name": "fips",
+     "type": "text",
+     "description": "Counties only: five-digit county code"
+    },
+    {
+     "name": "counties",
+     "type": "list",
+     "description": "Towns only: the counties it lies in"
+    },
+    {
+     "name": "at",
+     "type": "list",
+     "description": "Where to put its label, as x and y"
+    },
+    {
+     "name": "box",
+     "type": "list",
+     "description": "Counties only: left, top, right and bottom edges"
+    },
+    {
+     "name": "d",
+     "type": "text",
+     "description": "The outline, as an SVG path"
+    }
+   ]
+  },
+  {
+   "id": "data-sources",
+   "title": "Public data sources",
+   "short": "Agency websites that publish West Virginia data",
+   "summary": "Places where public agencies publish data about West Virginia, with a link and our status for each.",
+   "coverage": "Mostly statewide",
+   "status": "ready",
+   "updated": "2026-12-31",
+   "note": "This is a list of links. It doesn’t include the agencies’ records, and no status means that an agency has given permission to republish them.",
+   "sources": [
+    {
+     "name": "Each agency’s own website, linked in the url field"
+    }
+   ],
+   "collected": {
+    "method": "hand",
+    "summary": "Drafted and checked with AI assistants. COLLECTING.md has the details."
+   },
+   "permission": {
+    "basis": "own_work",
+    "detail": "Our own list, written in our own words."
+   },
+   "license": {
+    "name": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Use it for anything, with no credit needed."
+   },
+   "example": {
+    "csv": "data-sources.csv",
+    "json": "data-sources.json",
+    "fields": [
+     "name",
+     "agency",
+     "status"
+    ]
+   },
+   "files": [
+    {
+     "path": "datasets/data-sources/data-sources.csv",
+     "name": "data-sources.csv",
+     "format": "csv",
+     "rows": 32,
+     "bytes": 6076,
+     "contents": "One row per source"
+    },
+    {
+     "path": "datasets/data-sources/data-sources.json",
+     "name": "data-sources.json",
+     "format": "json",
+     "rows": 32,
+     "bytes": 9369,
+     "contents": "The same rows as JSON"
+    }
+   ],
+   "fields": [
+    {
+     "name": "id",
+     "type": "text",
+     "description": "Short name that stays the same"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "description": "What the source is"
+    },
+    {
+     "name": "agency",
+     "type": "text",
+     "description": "Who runs it"
+    },
+    {
+     "name": "coverage",
+     "type": "text",
+     "description": "Where it covers"
+    },
+    {
+     "name": "contents",
+     "type": "text",
+     "description": "What it holds"
+    },
+    {
+     "name": "status",
+     "type": "text",
+     "description": "Where we are with it",
+     "values": {
+      "collecting": "We have started collecting it",
+      "next": "Planned next",
+      "under_review": "We’re still checking how it works and its terms",
+      "need_to_ask": "We need the agency’s permission, a request or a fee first"
+     }
+    },
+    {
+     "name": "url",
+     "type": "url",
+     "description": "The agency’s page"
+    }
+   ],
+   "size": "32 sources"
+  }
+ ]
+}

@@ -6,14 +6,16 @@ OpenDataWV is an independent project. It is not affiliated with the State of Wes
 
 ## What's here
 
-| Data | Files | Where it stands |
-| --- | --- | --- |
-| Who governs each county | [`government/`](government) | Started with Raleigh County, which is still a draft. Each county's status says how far along it is. |
-| Public data sources | [`datasets/data-sources/`](datasets/data-sources) | 32 sources run by public agencies, with a link and our status for each |
-| Population | [`datasets/population/`](datasets/population) | Every county in 2020, and the state at each census from 1910 to 2020 |
-| Outlines | [`datasets/outlines/`](datasets/outlines) | Simplified county and town shapes for drawing a map |
+<!-- datasets:start -->
+| Dataset | What it is | Covers | Size | Status |
+| --- | --- | --- | --- | --- |
+| [County government bodies](datasets/county-government) | Public bodies, what each does and what data it collects | Raleigh County so far | 44 bodies | draft |
+| [Population](datasets/population) | Each county in 2020, and the state since 1910 | All 55 counties | 55 counties, 12 censuses | ready |
+| [County and town outlines](datasets/outlines) | Simplified shapes for drawing a map | Statewide | 55 counties, 231 towns | ready |
+| [Public data sources](datasets/data-sources) | Agency websites that publish West Virginia data | Mostly statewide | 32 sources | ready |
+<!-- datasets:end -->
 
-Tables come as CSV and JSON. The county data is YAML, plus a CSV of the bodies and one combined file, [`government/government.json`](government/government.json).
+Each folder's README explains its fields, source and license. Tables come as CSV and JSON. The county data is written as YAML, with a CSV of the bodies and one combined JSON file. [`datasets/index.json`](datasets/index.json) lists every dataset and file for programs to read.
 
 ## What isn't here
 
@@ -44,7 +46,11 @@ Each body says what it does, what data it collects, how, from where, what it's u
 
 [COLLECTING.md](COLLECTING.md) says where each dataset came from and how to repeat it. Population and the outlines are rebuilt by scripts in [`scripts/collect/`](scripts/collect). The source list and county data were researched by hand.
 
-## Fixing or adding something
+## Adding a dataset
+
+Follow [ADDING-A-DATASET.md](ADDING-A-DATASET.md). It takes a CSV and a description, with no code to change.
+
+## Fixing something
 
 Open an issue, or email [contact@opendatawv.com](mailto:contact@opendatawv.com). To send a change yourself:
 

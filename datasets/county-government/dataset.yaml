@@ -1,0 +1,124 @@
+title: County government bodies
+short: Public bodies, what each does and what data it collects
+summary: 'Public bodies that serve each county: what they do, what data they collect and where the public
+  can see it.'
+coverage: Raleigh County so far
+status: draft
+updated: '2027-01-01'
+note: This is a draft. Raleigh is the only county researched so far, and many answers still say not_found_yet.
+order: 1
+sources:
+- name: Each body’s own website, government directories and state law, linked in the source_urls field
+collected:
+  method: hand
+  summary: Researched and written with an AI assistant. COLLECTING.md has the details.
+permission:
+  basis: own_work
+  detail: Our own descriptions of public bodies. It holds none of their records, maps, logos or seals.
+license:
+  name: CC0 1.0
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+  note: Use it for anything, with no credit needed.
+example:
+  csv: public-bodies.csv
+  json: government.json
+  list: bodies
+  fields: [name, level, counties, what_it_does]
+files:
+- path: government/public-bodies.csv
+  contents: One row per body, with lists joined by semicolons
+  row_name: bodies
+  key:
+  - id
+- path: government/government.json
+  contents: The same bodies with full notes, plus the status of all 55 counties
+fields:
+- name: id
+  type: text
+  description: Short name that stays the same
+- name: name
+  type: text
+  description: Full name
+- name: level
+  type: text
+  description: Level of government
+  values:
+    state: State
+    regional: Serves several counties
+    county: County
+    municipal: City or town
+- name: category
+  type: text
+  description: Type of body, such as schools, courts or county_offices
+- name: counties
+  type: list
+  description: Counties it serves, or all
+- name: what_it_does
+  type: text
+  description: What it does, in our own words, or not_found_yet
+- name: data_collected
+  type: text
+  description: What data it holds, or not_found_yet
+- name: how_collected
+  type: text
+  description: How it gets the data, or not_found_yet
+- name: data_source
+  type: text
+  description: Where the data comes from, or not_found_yet
+- name: used_for
+  type: text
+  description: Why it keeps the data, or not_found_yet
+- name: where_public
+  type: text
+  description: Where the public can see the data
+  values:
+    online: Online
+    on_request: By asking
+    not_published_online: It isn’t published online
+    not_found_yet: We have not found the answer yet
+- name: kept_secure
+  type: text
+  description: Whether the data is kept secure
+  values:
+    'yes': 'Yes'
+    'no': 'No'
+    partial: Some of it
+    not_published_online: The body keeps it but does not publish it online
+    not_found_yet: We have not found the answer yet
+- name: shared_with_agencies
+  type: text
+  description: Whether it’s shared with other agencies
+  values:
+    'yes': 'Yes'
+    'no': 'No'
+    partial: Some of it
+    not_published_online: The body keeps it but does not publish it online
+    not_found_yet: We have not found the answer yet
+- name: made_public
+  type: text
+  description: Whether it’s made public
+  values:
+    'yes': 'Yes'
+    'no': 'No'
+    partial: Some of it
+    not_published_online: The body keeps it but does not publish it online
+    not_found_yet: We have not found the answer yet
+- name: sold
+  type: text
+  description: Whether it’s sold
+  values:
+    'yes': 'Yes'
+    'no': 'No'
+    partial: Some of it
+    not_published_online: The body keeps it but does not publish it online
+    not_found_yet: We have not found the answer yet
+- name: official_website
+  type: url
+  description: Its website
+  may_be_blank: true
+- name: source_urls
+  type: list
+  description: The pages we read
+- name: last_checked
+  type: date
+  description: When we last read those pages

@@ -1,4 +1,4 @@
-"""Check every file and write the combined JSON and CSV files.
+"""Check every file and write the JSON copies, catalog and READMEs.
 
 python3 scripts/build.py          check, then write
 python3 scripts/build.py --check  check only, and fail if a written file is out of date
@@ -11,6 +11,9 @@ from pathlib import Path
 
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
+
+import datasets
+from datasets import dump
 
 ROOT = Path(__file__).resolve().parent.parent
 GOV = ROOT / "government"
@@ -96,25 +99,6 @@ def government():
     return {"state": state, "counties": counties, "bodies": bodies}
 
 
-def table(path, key, numbers=()):
-    with path.open(encoding="utf-8", newline="") as f:
-        rows = list(csv.DictReader(f))
-    if len({r[key] for r in rows}) != len(rows):
-        fail(path, f"{key} repeats")
-    for r in rows:
-        for k, v in r.items():
-            if k is None or v is None:
-                fail(path, f"{r[key]}: wrong number of columns")
-            elif not v.strip():
-                fail(path, f"{r[key]}: {k} is blank")
-        for k in numbers:
-            try:
-                r[k] = int(r[k])
-            except (TypeError, ValueError):
-                fail(path, f"{r[key]}: {k} is not a whole number")
-    return rows
-
-
 def bodies_csv(bodies):
     """One row per body. Lists are joined with semicolons, and nested answers give their status."""
     answers = ["what_it_does", "data_collected", "how_collected", "data_source", "used_for"]
@@ -135,33 +119,27 @@ def bodies_csv(bodies):
 
 def main():
     check = "--check" in sys.argv[1:]
-    data = ROOT / "datasets"
-    out = {GOV / "government.json": government()}
-    for csv_path, key, numbers in (
-        (data / "data-sources/data-sources.csv", "id", ()),
-        (data / "population/county-population-2020.csv", "fips", ("population",)),
-        (data / "population/state-population-1910-2020.csv", "year", ("year", "population")),
-    ):
-        out[csv_path.with_suffix(".json")] = table(csv_path, key, numbers)
+    gov = government()
+    built = {GOV / "government.json": dump(gov), GOV / "public-bodies.csv": bodies_csv(gov["bodies"])}
+    texts, tables = datasets.build(ROOT, load, validator("dataset.schema.json"), built, fail)
 
-    pop = out[data / "population/county-population-2020.json"]
-    state = out[data / "population/state-population-1910-2020.json"]
-    gov = out[GOV / "government.json"]
+    # Checks that compare one dataset with another.
+    data = ROOT / "datasets"
     if not errors:
+        counties = {(c["fips"], c["name"]) for c in gov["counties"]}
+        pop = tables[data / "population/county-population-2020.csv"]
+        state = tables[data / "population/state-population-1910-2020.csv"]
         if sum(r["population"] for r in pop) != state[-1]["population"]:
             fail(data / "population", "county populations do not add up to the 2020 state total")
-        if {(r["fips"], r["county"] + " County") for r in pop} != {(c["fips"], c["name"]) for c in gov["counties"]}:
+        if {(r["fips"], r["county"] + " County") for r in pop} != counties:
             fail(data / "population", "counties do not match government/counties")
-
-    path = data / "outlines/outlines.json"
-    shapes = json.loads(path.read_text(encoding="utf-8"))["counties"]
-    if {(s["id"], s["fips"]) for s in shapes} != {(c["id"], c["fips"]) for c in gov["counties"]}:
-        fail(path, "counties do not match government/counties")
+        path = data / "outlines/outlines.json"
+        shapes = json.loads(path.read_text(encoding="utf-8"))["counties"]
+        if {(s["fips"], s["name"] + " County") for s in shapes} != counties:
+            fail(path, "counties do not match government/counties")
 
     if not errors:
-        texts = {p: json.dumps(v, indent=1, ensure_ascii=False) + "\n" for p, v in out.items()}
-        texts[GOV / "public-bodies.csv"] = bodies_csv(gov["bodies"])
-        for path, text in texts.items():
+        for path, text in {**built, **texts}.items():
             if check:
                 if not path.exists() or path.read_text(encoding="utf-8") != text:
                     fail(path, "out of date; run python3 scripts/build.py")
@@ -170,7 +148,8 @@ def main():
     if errors:
         print("\n".join(errors))
         sys.exit(1)
-    print(f"OK: {len(gov['counties'])} counties, {len(gov['bodies'])} bodies, {len(texts)} files written by the build")
+    found = len([p for p in texts if p.name == "README.md"]) - 1
+    print(f"OK: {found} datasets, {len(gov['counties'])} counties, {len(gov['bodies'])} bodies")
 
 
 main()

@@ -1,0 +1,59 @@
+title: Public data sources
+short: Agency websites that publish West Virginia data
+summary: Places where public agencies publish data about West Virginia, with a link and our status for
+  each.
+coverage: Mostly statewide
+status: ready
+updated: '2026-12-31'
+note: This is a list of links. It doesn’t include the agencies’ records, and no status means that an agency
+  has given permission to republish them.
+order: 4
+sources:
+- name: Each agency’s own website, linked in the url field
+collected:
+  method: hand
+  summary: Drafted and checked with AI assistants. COLLECTING.md has the details.
+permission:
+  basis: own_work
+  detail: Our own list, written in our own words.
+license:
+  name: CC0 1.0
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+  note: Use it for anything, with no credit needed.
+example:
+  csv: data-sources.csv
+  json: data-sources.json
+  fields: [name, agency, status]
+files:
+- path: datasets/data-sources/data-sources.csv
+  contents: One row per source
+  row_name: sources
+  key:
+  - id
+fields:
+- name: id
+  type: text
+  description: Short name that stays the same
+- name: name
+  type: text
+  description: What the source is
+- name: agency
+  type: text
+  description: Who runs it
+- name: coverage
+  type: text
+  description: Where it covers
+- name: contents
+  type: text
+  description: What it holds
+- name: status
+  type: text
+  description: Where we are with it
+  values:
+    collecting: We have started collecting it
+    next: Planned next
+    under_review: We’re still checking how it works and its terms
+    need_to_ask: We need the agency’s permission, a request or a fee first
+- name: url
+  type: url
+  description: The agency’s page

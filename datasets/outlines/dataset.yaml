@@ -1,0 +1,55 @@
+title: County and town outlines
+short: Simplified shapes for drawing a map
+summary: Simplified shapes of West Virginia’s counties and towns, for drawing a map on a screen.
+coverage: Statewide
+size: 55 counties, 231 towns
+status: ready
+updated: '2027-01-01'
+note: These are not legal boundaries or GIS coordinates. Each shape is scaled to a drawing 10,000 units
+  wide. Some towns shown, such as Rhodell, may no longer be incorporated.
+order: 3
+sources:
+- name: USGS National Boundary Dataset for West Virginia, published February 12, 2026, built from the
+    Census Bureau’s 2025 TIGER/Line files
+  url: https://prd-tnm.s3.amazonaws.com/StagedProducts/GovtUnit/GPKG/GOVTUNIT_West_Virginia_State_GPKG.zip
+collected:
+  method: script
+  summary: A script downloads the USGS file, simplifies the shapes and scales them.
+  script: scripts/collect/outlines.py
+permission:
+  basis: public_domain
+  detail: Work of two federal agencies, the US Geological Survey and the Census Bureau. USGS lists no
+    limits on use.
+license:
+  name: CC0 1.0
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+  note: We don’t need credit. USGS asks for credit if you use the shapes.
+example:
+  json: outlines.json
+  list: counties
+  fields: [name, fips, d]
+files:
+- path: datasets/outlines/outlines.json
+  contents: A list of counties and a list of towns, with the drawing’s size
+fields:
+- name: name
+  type: text
+  description: The county or town
+- name: id
+  type: text
+  description: 'Counties only: short name, the same as its folder in government/counties'
+- name: fips
+  type: text
+  description: 'Counties only: five-digit county code'
+- name: counties
+  type: list
+  description: 'Towns only: the counties it lies in'
+- name: at
+  type: list
+  description: Where to put its label, as x and y
+- name: box
+  type: list
+  description: 'Counties only: left, top, right and bottom edges'
+- name: d
+  type: text
+  description: The outline, as an SVG path

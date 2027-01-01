@@ -1,6 +1,6 @@
 # How this data is collected
 
-Two of the four datasets come from a script you can run yourself. The other two were researched and written by hand, with an AI assistant doing the reading.
+Population and the outlines come from scripts you can run yourself. The source list and county data were researched and written by hand, with an AI assistant doing the reading.
 
 | Data | How it's made | Repeat it with |
 | --- | --- | --- |
