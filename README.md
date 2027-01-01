@@ -13,7 +13,7 @@ OpenDataWV is an independent project. It is not affiliated with the State of Wes
 | Population | [`datasets/population/`](datasets/population) | Every county in 2020, and the state at each census from 1910 to 2020 |
 | Outlines | [`datasets/outlines/`](datasets/outlines) | Simplified county and town shapes for drawing a map |
 
-Tables come as CSV and JSON. The county data is YAML plus one combined file, [`government/government.json`](government/government.json).
+Tables come as CSV and JSON. The county data is YAML, plus a CSV of the bodies and one combined file, [`government/government.json`](government/government.json).
 
 ## What isn't here
 
@@ -29,6 +29,7 @@ government/
   regional/*.yaml                   bodies that serve several counties
   statewide/*.yaml                  bodies that serve all 55
   government.json                   all of the above in one file
+  public-bodies.csv                 the bodies as a table, one row each
 ```
 
 Each body says what it does, what data it collects, how, from where, what it's used for and where the public can see it. It also says whether the data is kept secure, shared, made public or sold. Every field is defined in [`schema/body.schema.json`](schema/body.schema.json).
@@ -36,6 +37,7 @@ Each body says what it does, what data it collects, how, from where, what it's u
 - Every body has at least one source link and the date it was last checked.
 - An answer we haven't found is written as `not_found_yet`. We don't guess.
 - `review_note` says what still needs checking in an entry.
+- The CSV gives only the status for where data is public and how it's handled. The JSON has the full notes.
 - Officeholder and staff names are left out.
 
 ## How it's collected
@@ -46,7 +48,7 @@ Each body says what it does, what data it collects, how, from where, what it's u
 
 Open an issue, or email [contact@opendatawv.com](mailto:contact@opendatawv.com). To send a change yourself:
 
-1. Edit the YAML or CSV file. Don't edit the JSON files, because the build writes them.
+1. Edit the YAML or CSV file. Don't edit the JSON files or `public-bodies.csv`, because the build writes them.
 2. Put `"yes"`, `"no"` and dates such as `"2027-01-01"` in quotes. Many YAML readers turn a bare `yes` into `true`.
 3. Run `pip install -r requirements.txt`, then `python3 scripts/build.py`.
 4. Open a pull request. The same check runs there.

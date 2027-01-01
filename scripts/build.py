@@ -1,9 +1,10 @@
-"""Check every file and write the combined JSON files.
+"""Check every file and write the combined JSON and CSV files.
 
 python3 scripts/build.py          check, then write
 python3 scripts/build.py --check  check only, and fail if a written file is out of date
 """
 import csv
+import io
 import json
 import sys
 from pathlib import Path
@@ -114,6 +115,24 @@ def table(path, key, numbers=()):
     return rows
 
 
+def bodies_csv(bodies):
+    """One row per body. Lists are joined with semicolons, and nested answers give their status."""
+    answers = ["what_it_does", "data_collected", "how_collected", "data_source", "used_for"]
+    governance = ["kept_secure", "shared_with_agencies", "made_public", "sold"]
+    f = io.StringIO()
+    w = csv.writer(f, lineterminator="\n")
+    w.writerow(["id", "name", "level", "category", "counties", *answers, "where_public", *governance,
+                "official_website", "source_urls", "last_checked"])
+    for b in bodies:
+        w.writerow([
+            b["id"], b["name"], b["level"], b["category"], ";".join(b["counties"]),
+            *(b[k] for k in answers), b["where_public"]["status"],
+            *(b["data_governance"][k]["status"] for k in governance),
+            b.get("official_website", ""), ";".join(b["source_urls"]), b["last_checked"],
+        ])
+    return f.getvalue()
+
+
 def main():
     check = "--check" in sys.argv[1:]
     data = ROOT / "datasets"
@@ -140,8 +159,9 @@ def main():
         fail(path, "counties do not match government/counties")
 
     if not errors:
-        for path, value in out.items():
-            text = json.dumps(value, indent=1, ensure_ascii=False) + "\n"
+        texts = {p: json.dumps(v, indent=1, ensure_ascii=False) + "\n" for p, v in out.items()}
+        texts[GOV / "public-bodies.csv"] = bodies_csv(gov["bodies"])
+        for path, text in texts.items():
             if check:
                 if not path.exists() or path.read_text(encoding="utf-8") != text:
                     fail(path, "out of date; run python3 scripts/build.py")
@@ -150,7 +170,7 @@ def main():
     if errors:
         print("\n".join(errors))
         sys.exit(1)
-    print(f"OK: {len(gov['counties'])} counties, {len(gov['bodies'])} bodies, {len(out)} JSON files")
+    print(f"OK: {len(gov['counties'])} counties, {len(gov['bodies'])} bodies, {len(texts)} files written by the build")
 
 
 main()
