@@ -1,0 +1,398 @@
+{
+ "state": {
+  "id": "wv",
+  "name": "West Virginia",
+  "fips": "54",
+  "county_count": 55,
+  "independent_notice": "OpenDataWV is an independent project. It is not affiliated with, endorsed by, or operated by the State of West Virginia or any listed agency.",
+  "permission_policy": "Public bodies are described in our own words and linked to their official websites. Agency records, counts, maps, logos and seals are not republished without an open license, a public domain notice or written permission."
+ },
+ "counties": [
+  {
+   "id": "barbour",
+   "name": "Barbour County",
+   "fips": "54001",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "berkeley",
+   "name": "Berkeley County",
+   "fips": "54003",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "boone",
+   "name": "Boone County",
+   "fips": "54005",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "braxton",
+   "name": "Braxton County",
+   "fips": "54007",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "brooke",
+   "name": "Brooke County",
+   "fips": "54009",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "cabell",
+   "name": "Cabell County",
+   "fips": "54011",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "calhoun",
+   "name": "Calhoun County",
+   "fips": "54013",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "clay",
+   "name": "Clay County",
+   "fips": "54015",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "doddridge",
+   "name": "Doddridge County",
+   "fips": "54017",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "fayette",
+   "name": "Fayette County",
+   "fips": "54019",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "gilmer",
+   "name": "Gilmer County",
+   "fips": "54021",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "grant",
+   "name": "Grant County",
+   "fips": "54023",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "greenbrier",
+   "name": "Greenbrier County",
+   "fips": "54025",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "hampshire",
+   "name": "Hampshire County",
+   "fips": "54027",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "hancock",
+   "name": "Hancock County",
+   "fips": "54029",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "hardy",
+   "name": "Hardy County",
+   "fips": "54031",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "harrison",
+   "name": "Harrison County",
+   "fips": "54033",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "jackson",
+   "name": "Jackson County",
+   "fips": "54035",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "jefferson",
+   "name": "Jefferson County",
+   "fips": "54037",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "kanawha",
+   "name": "Kanawha County",
+   "fips": "54039",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "lewis",
+   "name": "Lewis County",
+   "fips": "54041",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "lincoln",
+   "name": "Lincoln County",
+   "fips": "54043",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "logan",
+   "name": "Logan County",
+   "fips": "54045",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "marion",
+   "name": "Marion County",
+   "fips": "54049",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "marshall",
+   "name": "Marshall County",
+   "fips": "54051",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "mason",
+   "name": "Mason County",
+   "fips": "54053",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "mcdowell",
+   "name": "McDowell County",
+   "fips": "54047",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "mercer",
+   "name": "Mercer County",
+   "fips": "54055",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "mineral",
+   "name": "Mineral County",
+   "fips": "54057",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "mingo",
+   "name": "Mingo County",
+   "fips": "54059",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "monongalia",
+   "name": "Monongalia County",
+   "fips": "54061",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "monroe",
+   "name": "Monroe County",
+   "fips": "54063",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "morgan",
+   "name": "Morgan County",
+   "fips": "54065",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "nicholas",
+   "name": "Nicholas County",
+   "fips": "54067",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "ohio",
+   "name": "Ohio County",
+   "fips": "54069",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "pendleton",
+   "name": "Pendleton County",
+   "fips": "54071",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "pleasants",
+   "name": "Pleasants County",
+   "fips": "54073",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "pocahontas",
+   "name": "Pocahontas County",
+   "fips": "54075",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "preston",
+   "name": "Preston County",
+   "fips": "54077",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "putnam",
+   "name": "Putnam County",
+   "fips": "54079",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "raleigh",
+   "name": "Raleigh County",
+   "fips": "54081",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "randolph",
+   "name": "Randolph County",
+   "fips": "54083",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "ritchie",
+   "name": "Ritchie County",
+   "fips": "54085",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "roane",
+   "name": "Roane County",
+   "fips": "54087",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "summers",
+   "name": "Summers County",
+   "fips": "54089",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "taylor",
+   "name": "Taylor County",
+   "fips": "54091",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "tucker",
+   "name": "Tucker County",
+   "fips": "54093",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "tyler",
+   "name": "Tyler County",
+   "fips": "54095",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "upshur",
+   "name": "Upshur County",
+   "fips": "54097",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "wayne",
+   "name": "Wayne County",
+   "fips": "54099",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "webster",
+   "name": "Webster County",
+   "fips": "54101",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "wetzel",
+   "name": "Wetzel County",
+   "fips": "54103",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "wirt",
+   "name": "Wirt County",
+   "fips": "54105",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "wood",
+   "name": "Wood County",
+   "fips": "54107",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  },
+  {
+   "id": "wyoming",
+   "name": "Wyoming County",
+   "fips": "54109",
+   "status": "not_started",
+   "status_note": "No public bodies have been added for this county yet."
+  }
+ ],
+ "bodies": []
+}

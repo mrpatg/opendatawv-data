@@ -1,0 +1,11 @@
+id: wv
+name: West Virginia
+fips: "54"
+county_count: 55
+independent_notice: >-
+  OpenDataWV is an independent project. It is not affiliated with, endorsed by,
+  or operated by the State of West Virginia or any listed agency.
+permission_policy: >-
+  Public bodies are described in our own words and linked to their official
+  websites. Agency records, counts, maps, logos and seals are not republished
+  without an open license, a public domain notice or written permission.

@@ -1,0 +1,33 @@
+id,name,agency,coverage,contents,status,url
+wvdep-permits,"WVDEP permits, wells and production",Dept. of Environmental Protection,Statewide,"Oil and gas permits, wells and yearly production, plus mining and water permits",need_to_ask,https://dep.wv.gov/oil-and-gas/databaseinfo/pages/default.aspx
+health-inspections,Food and sanitation inspections,County health departments,Gilmer County so far,Restaurant and facility inspection results,collecting,https://www.gilmerhealthwv.com
+wvdot-layers,"Roads, bridges and traffic counts",Dept. of Transportation,Statewide,"57 map layers, including bridges, routes, traffic counts, rail crossings, trails and signs",next,https://data-wvdot.opendata.arcgis.com/
+broadband,Broadband projects and unserved locations,Dept. of Economic Development,Statewide,"Funded broadband projects, grant recipients and eligible locations",next,https://broadband.wv.gov/
+legislature,Bills and roll-call votes,WV Legislature,"Statewide, 1993 to 2026","Bills, sponsors, status and votes for each session",next,https://www.wvlegislature.gov/bill_status/bill_status.cfm
+court-opinions,Supreme Court opinions,Supreme Court of Appeals,"Statewide, 1991 to 2026","Every posted opinion with date, case number, case type and PDF",next,https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/opinions
+lobbyists,Registered lobbyists and their employers,WV Ethics Commission,Statewide,Current lobbyists and who they represent,next,https://ethics.wv.gov/lobbyist-directories
+fish-stocking,Fish stocking,Division of Natural Resources,Statewide,Waters stocked each day in season,next,https://wvdnr.gov/fishing/fish-stocking/
+higher-ed,"College enrollment, graduation and retention",Higher Education Policy Commission,Statewide,"Enrollment, graduation, retention and staffing by college",next,https://www.wvhepc.edu/resources/data-portal/
+parcels,Statewide tax parcels,WVU GIS Technical Center and WV Tax Division,Statewide,Parcel shapes and assessment details,under_review,https://www.mapwv.gov/parcel/
+gis-clearinghouse,State GIS clearinghouse and building footprints,WVU GIS Technical Center,Statewide,"Boundaries, elevation, imagery, land use and more",under_review,https://wvgis.wvu.edu/data/data.php
+elections,Election results,Secretary of State,"Statewide, 2008 to 2026",Results by race and county,under_review,https://sos.wv.gov/elections/election-data/historical-election-results-and-turnout
+campaign-finance,Campaign contributions and spending,Secretary of State,Statewide,Reports filed by candidates and committees,under_review,https://cfrs.wvsos.gov/public/accessreports?tab=filedreports
+checkbook,State spending and vendor payments,State Auditor,"State agencies, plus counties and cities","Vendor payments, budgets, pay totals and local spending",under_review,https://www.wvcheckbook.gov/about
+contracts,State contract awards,Dept. of Administration,"State agencies, 2020 to 2026","Weekly lists of contracts awarded, with vendor and amount",under_review,https://www.state.wv.us/admin/purchase/Awards/default.html
+boil-water,Boil water notices,Dept. of Health,Statewide,Active and lifted boil water orders by county,under_review,https://oehsportal.wvdhhr.org/boilwater
+care-facilities,Hospital and nursing home inspections,Office of Inspector General,Statewide,Facility licenses and inspection findings,under_review,https://ohflac.wvdhhr.org/
+childcare,Licensed child care providers,Dept. of Human Services,Statewide,"Providers by county, type and city, with monitoring checklists",under_review,https://www.wvdhhr.org/bcf/ece/cccenters/ecewvisearch.asp
+liquor-licenses,Liquor licenses,Alcohol Beverage Control Administration,Statewide,"License holders, type, status and address",under_review,https://www.wvabca.com/licensesearch.aspx
+geology-files,Well logs and coal mine maps,Geological and Economic Survey,Statewide,"Scanned well logs, core photos and mine maps",under_review,https://downloads.wvgs.wvnet.edu/
+road-conditions,Road conditions and closures,Dept. of Transportation,Statewide,"Current alerts, closures and roadwork",under_review,https://wv511.org/current_alerts.aspx
+rain-gauges,Rain and stream gauges,Emergency Management Division; US Geological Survey,Statewide,Live rainfall and stream levels,under_review,https://emd.wv.gov/iflows
+crime-stats,Crime statistics,WV State Police; FBI,"Statewide, by agency",Yearly crime counts by police agency,under_review,https://cde.ucr.cjis.gov/
+psc-cases,Utility rate cases,Public Service Commission,Statewide,Utility case filings and orders,under_review,https://www.wv.gov/agencies/public-service-commission
+labor,Workplace and contractor records,Division of Labor,Statewide,Contractor licenses and labor enforcement,under_review,https://labor.wv.gov/
+licensing-boards,Professional licenses,About 30 independent boards,Statewide,"Licenses and discipline for nurses, doctors, contractors and others",under_review,http://www.wvlicensingboards.com/boards.cfm
+wvdep-hub,WVDEP open data hub,Dept. of Environmental Protection,Statewide,"Mining, water, air, waste and cleanup layers",need_to_ask,https://data-wvdep.opendata.arcgis.com/
+wvdep-documents,WVDEP permit documents,Dept. of Environmental Protection,Statewide,"Inspection letters, enforcement notices and permit filings",need_to_ask,https://dep.wv.gov/Data
+drinking-water,Drinking water tests and violations,Dept. of Health,Statewide,"Water system test results, violations and enforcement",need_to_ask,https://oehs.wvdhhr.org/eed/compliance-enforcement/wv-drinking-water-viewer/
+business-registry,Registered businesses,Secretary of State,Statewide,"Companies, officers and registered agents",need_to_ask,https://apps.sos.wv.gov/business/corporations/searchadvanced.aspx
+school-data,School performance,Dept. of Education,"Statewide, by school","Enrollment, test results and graduation rates",need_to_ask,https://wvde.us/data-school-improvement/education-data
+fire-inspections,Fire marshal inspections,Fire Marshal's Office,Statewide,Fire safety inspection results,need_to_ask,https://firemarshal.wv.gov/divisions/fire-life-safety-inspections

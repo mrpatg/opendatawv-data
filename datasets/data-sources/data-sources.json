@@ -1,0 +1,290 @@
+[
+ {
+  "id": "wvdep-permits",
+  "name": "WVDEP permits, wells and production",
+  "agency": "Dept. of Environmental Protection",
+  "coverage": "Statewide",
+  "contents": "Oil and gas permits, wells and yearly production, plus mining and water permits",
+  "status": "need_to_ask",
+  "url": "https://dep.wv.gov/oil-and-gas/databaseinfo/pages/default.aspx"
+ },
+ {
+  "id": "health-inspections",
+  "name": "Food and sanitation inspections",
+  "agency": "County health departments",
+  "coverage": "Gilmer County so far",
+  "contents": "Restaurant and facility inspection results",
+  "status": "collecting",
+  "url": "https://www.gilmerhealthwv.com"
+ },
+ {
+  "id": "wvdot-layers",
+  "name": "Roads, bridges and traffic counts",
+  "agency": "Dept. of Transportation",
+  "coverage": "Statewide",
+  "contents": "57 map layers, including bridges, routes, traffic counts, rail crossings, trails and signs",
+  "status": "next",
+  "url": "https://data-wvdot.opendata.arcgis.com/"
+ },
+ {
+  "id": "broadband",
+  "name": "Broadband projects and unserved locations",
+  "agency": "Dept. of Economic Development",
+  "coverage": "Statewide",
+  "contents": "Funded broadband projects, grant recipients and eligible locations",
+  "status": "next",
+  "url": "https://broadband.wv.gov/"
+ },
+ {
+  "id": "legislature",
+  "name": "Bills and roll-call votes",
+  "agency": "WV Legislature",
+  "coverage": "Statewide, 1993 to 2026",
+  "contents": "Bills, sponsors, status and votes for each session",
+  "status": "next",
+  "url": "https://www.wvlegislature.gov/bill_status/bill_status.cfm"
+ },
+ {
+  "id": "court-opinions",
+  "name": "Supreme Court opinions",
+  "agency": "Supreme Court of Appeals",
+  "coverage": "Statewide, 1991 to 2026",
+  "contents": "Every posted opinion with date, case number, case type and PDF",
+  "status": "next",
+  "url": "https://www.courtswv.gov/appellate-courts/supreme-court-of-appeals/opinions"
+ },
+ {
+  "id": "lobbyists",
+  "name": "Registered lobbyists and their employers",
+  "agency": "WV Ethics Commission",
+  "coverage": "Statewide",
+  "contents": "Current lobbyists and who they represent",
+  "status": "next",
+  "url": "https://ethics.wv.gov/lobbyist-directories"
+ },
+ {
+  "id": "fish-stocking",
+  "name": "Fish stocking",
+  "agency": "Division of Natural Resources",
+  "coverage": "Statewide",
+  "contents": "Waters stocked each day in season",
+  "status": "next",
+  "url": "https://wvdnr.gov/fishing/fish-stocking/"
+ },
+ {
+  "id": "higher-ed",
+  "name": "College enrollment, graduation and retention",
+  "agency": "Higher Education Policy Commission",
+  "coverage": "Statewide",
+  "contents": "Enrollment, graduation, retention and staffing by college",
+  "status": "next",
+  "url": "https://www.wvhepc.edu/resources/data-portal/"
+ },
+ {
+  "id": "parcels",
+  "name": "Statewide tax parcels",
+  "agency": "WVU GIS Technical Center and WV Tax Division",
+  "coverage": "Statewide",
+  "contents": "Parcel shapes and assessment details",
+  "status": "under_review",
+  "url": "https://www.mapwv.gov/parcel/"
+ },
+ {
+  "id": "gis-clearinghouse",
+  "name": "State GIS clearinghouse and building footprints",
+  "agency": "WVU GIS Technical Center",
+  "coverage": "Statewide",
+  "contents": "Boundaries, elevation, imagery, land use and more",
+  "status": "under_review",
+  "url": "https://wvgis.wvu.edu/data/data.php"
+ },
+ {
+  "id": "elections",
+  "name": "Election results",
+  "agency": "Secretary of State",
+  "coverage": "Statewide, 2008 to 2026",
+  "contents": "Results by race and county",
+  "status": "under_review",
+  "url": "https://sos.wv.gov/elections/election-data/historical-election-results-and-turnout"
+ },
+ {
+  "id": "campaign-finance",
+  "name": "Campaign contributions and spending",
+  "agency": "Secretary of State",
+  "coverage": "Statewide",
+  "contents": "Reports filed by candidates and committees",
+  "status": "under_review",
+  "url": "https://cfrs.wvsos.gov/public/accessreports?tab=filedreports"
+ },
+ {
+  "id": "checkbook",
+  "name": "State spending and vendor payments",
+  "agency": "State Auditor",
+  "coverage": "State agencies, plus counties and cities",
+  "contents": "Vendor payments, budgets, pay totals and local spending",
+  "status": "under_review",
+  "url": "https://www.wvcheckbook.gov/about"
+ },
+ {
+  "id": "contracts",
+  "name": "State contract awards",
+  "agency": "Dept. of Administration",
+  "coverage": "State agencies, 2020 to 2026",
+  "contents": "Weekly lists of contracts awarded, with vendor and amount",
+  "status": "under_review",
+  "url": "https://www.state.wv.us/admin/purchase/Awards/default.html"
+ },
+ {
+  "id": "boil-water",
+  "name": "Boil water notices",
+  "agency": "Dept. of Health",
+  "coverage": "Statewide",
+  "contents": "Active and lifted boil water orders by county",
+  "status": "under_review",
+  "url": "https://oehsportal.wvdhhr.org/boilwater"
+ },
+ {
+  "id": "care-facilities",
+  "name": "Hospital and nursing home inspections",
+  "agency": "Office of Inspector General",
+  "coverage": "Statewide",
+  "contents": "Facility licenses and inspection findings",
+  "status": "under_review",
+  "url": "https://ohflac.wvdhhr.org/"
+ },
+ {
+  "id": "childcare",
+  "name": "Licensed child care providers",
+  "agency": "Dept. of Human Services",
+  "coverage": "Statewide",
+  "contents": "Providers by county, type and city, with monitoring checklists",
+  "status": "under_review",
+  "url": "https://www.wvdhhr.org/bcf/ece/cccenters/ecewvisearch.asp"
+ },
+ {
+  "id": "liquor-licenses",
+  "name": "Liquor licenses",
+  "agency": "Alcohol Beverage Control Administration",
+  "coverage": "Statewide",
+  "contents": "License holders, type, status and address",
+  "status": "under_review",
+  "url": "https://www.wvabca.com/licensesearch.aspx"
+ },
+ {
+  "id": "geology-files",
+  "name": "Well logs and coal mine maps",
+  "agency": "Geological and Economic Survey",
+  "coverage": "Statewide",
+  "contents": "Scanned well logs, core photos and mine maps",
+  "status": "under_review",
+  "url": "https://downloads.wvgs.wvnet.edu/"
+ },
+ {
+  "id": "road-conditions",
+  "name": "Road conditions and closures",
+  "agency": "Dept. of Transportation",
+  "coverage": "Statewide",
+  "contents": "Current alerts, closures and roadwork",
+  "status": "under_review",
+  "url": "https://wv511.org/current_alerts.aspx"
+ },
+ {
+  "id": "rain-gauges",
+  "name": "Rain and stream gauges",
+  "agency": "Emergency Management Division; US Geological Survey",
+  "coverage": "Statewide",
+  "contents": "Live rainfall and stream levels",
+  "status": "under_review",
+  "url": "https://emd.wv.gov/iflows"
+ },
+ {
+  "id": "crime-stats",
+  "name": "Crime statistics",
+  "agency": "WV State Police; FBI",
+  "coverage": "Statewide, by agency",
+  "contents": "Yearly crime counts by police agency",
+  "status": "under_review",
+  "url": "https://cde.ucr.cjis.gov/"
+ },
+ {
+  "id": "psc-cases",
+  "name": "Utility rate cases",
+  "agency": "Public Service Commission",
+  "coverage": "Statewide",
+  "contents": "Utility case filings and orders",
+  "status": "under_review",
+  "url": "https://www.wv.gov/agencies/public-service-commission"
+ },
+ {
+  "id": "labor",
+  "name": "Workplace and contractor records",
+  "agency": "Division of Labor",
+  "coverage": "Statewide",
+  "contents": "Contractor licenses and labor enforcement",
+  "status": "under_review",
+  "url": "https://labor.wv.gov/"
+ },
+ {
+  "id": "licensing-boards",
+  "name": "Professional licenses",
+  "agency": "About 30 independent boards",
+  "coverage": "Statewide",
+  "contents": "Licenses and discipline for nurses, doctors, contractors and others",
+  "status": "under_review",
+  "url": "http://www.wvlicensingboards.com/boards.cfm"
+ },
+ {
+  "id": "wvdep-hub",
+  "name": "WVDEP open data hub",
+  "agency": "Dept. of Environmental Protection",
+  "coverage": "Statewide",
+  "contents": "Mining, water, air, waste and cleanup layers",
+  "status": "need_to_ask",
+  "url": "https://data-wvdep.opendata.arcgis.com/"
+ },
+ {
+  "id": "wvdep-documents",
+  "name": "WVDEP permit documents",
+  "agency": "Dept. of Environmental Protection",
+  "coverage": "Statewide",
+  "contents": "Inspection letters, enforcement notices and permit filings",
+  "status": "need_to_ask",
+  "url": "https://dep.wv.gov/Data"
+ },
+ {
+  "id": "drinking-water",
+  "name": "Drinking water tests and violations",
+  "agency": "Dept. of Health",
+  "coverage": "Statewide",
+  "contents": "Water system test results, violations and enforcement",
+  "status": "need_to_ask",
+  "url": "https://oehs.wvdhhr.org/eed/compliance-enforcement/wv-drinking-water-viewer/"
+ },
+ {
+  "id": "business-registry",
+  "name": "Registered businesses",
+  "agency": "Secretary of State",
+  "coverage": "Statewide",
+  "contents": "Companies, officers and registered agents",
+  "status": "need_to_ask",
+  "url": "https://apps.sos.wv.gov/business/corporations/searchadvanced.aspx"
+ },
+ {
+  "id": "school-data",
+  "name": "School performance",
+  "agency": "Dept. of Education",
+  "coverage": "Statewide, by school",
+  "contents": "Enrollment, test results and graduation rates",
+  "status": "need_to_ask",
+  "url": "https://wvde.us/data-school-improvement/education-data"
+ },
+ {
+  "id": "fire-inspections",
+  "name": "Fire marshal inspections",
+  "agency": "Fire Marshal's Office",
+  "coverage": "Statewide",
+  "contents": "Fire safety inspection results",
+  "status": "need_to_ask",
+  "url": "https://firemarshal.wv.gov/divisions/fire-life-safety-inspections"
+ }
+]

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public body",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "counties", "category", "level", "tie", "source_urls", "last_checked",
+    "what_it_does", "data_collected", "how_collected", "data_source", "used_for", "where_public", "data_governance"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "name": {"type": "string", "minLength": 1},
+    "counties": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+    "category": {"enum": ["county_offices", "cities_and_towns", "schools", "water_sewer_waste", "health_and_housing", "courts", "regional_bodies", "state_agencies"]},
+    "level": {"enum": ["state", "regional", "county", "municipal"]},
+    "tie": {"enum": ["local", "regional", "statewide"]},
+    "regulated_by": {"type": "string", "minLength": 1},
+    "official_website": {"$ref": "#/$defs/url"},
+    "source_urls": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/url"}},
+    "last_checked": {"type": "string", "format": "date"},
+    "what_it_does": {"$ref": "#/$defs/answer"},
+    "data_collected": {"$ref": "#/$defs/answer"},
+    "how_collected": {"$ref": "#/$defs/answer"},
+    "data_source": {"$ref": "#/$defs/answer"},
+    "used_for": {"$ref": "#/$defs/answer"},
+    "where_public": {
+      "type": "object", "additionalProperties": false, "required": ["status", "summary"],
+      "properties": {
+        "status": {"enum": ["online", "on_request", "not_published_online", "not_found_yet"]},
+        "summary": {"type": "string", "minLength": 1},
+        "direct_url": {"$ref": "#/$defs/url"}
+      }
+    },
+    "data_governance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kept_secure", "shared_with_agencies", "made_public", "sold"],
+      "properties": {
+        "kept_secure": {"$ref": "#/$defs/disclosure"},
+        "shared_with_agencies": {"$ref": "#/$defs/disclosure"},
+        "made_public": {"$ref": "#/$defs/disclosure"},
+        "sold": {"$ref": "#/$defs/disclosure"}
+      }
+    }
+  },
+  "$defs": {
+    "url": {"type": "string", "pattern": "^https?://[^\\s]+$"},
+    "answer": {"type": "string", "minLength": 1, "description": "Plain text in our own words, or exactly not_found_yet."},
+    "disclosure": {
+      "type": "object", "additionalProperties": false, "required": ["status", "summary"],
+      "properties": {
+        "status": {"enum": ["yes", "no", "partial", "not_found_yet", "not_published_online"]},
+        "summary": {"type": "string", "minLength": 1},
+        "disclosure_required": {"enum": ["yes", "no", "not_applicable", "not_found_yet"]},
+        "url": {"$ref": "#/$defs/url"}
+      }
+    }
+  }
+}

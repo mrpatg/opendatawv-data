@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "County",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "fips", "status", "status_note"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z]+(-[a-z]+)*$"},
+    "name": {"type": "string", "pattern": " County$"},
+    "fips": {"type": "string", "pattern": "^54[0-9]{3}$"},
+    "status": {"enum": ["complete", "in_progress", "not_started"]},
+    "status_note": {"type": "string", "minLength": 1},
+    "last_checked": {"type": "string", "format": "date"},
+    "notes": {"type": "array", "items": {"type": "string"}}
+  },
+  "if": {"properties": {"status": {"enum": ["complete", "in_progress"]}}},
+  "then": {"required": ["last_checked"]}
+}
